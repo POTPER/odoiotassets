@@ -274,7 +274,7 @@
   },
   {
     "TrainTaskId": 20,
-    "TrainTaskName": "微知筑\n监测运维平台",
+    "TrainTaskName": "见微知筑\n监测运维平台",
     "TaskTypeId": 2,
     "ImagePath": "Assets/TaskIcon/icon_wdgc.png",
     "PythonExePath": "/usr/bin/python3",
