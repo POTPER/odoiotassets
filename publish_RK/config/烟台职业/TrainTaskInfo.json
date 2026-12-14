@@ -276,7 +276,7 @@
     "TrainTaskId": 20,
     "TrainTaskName": "微知筑\n监测运维平台",
     "TaskTypeId": 2,
-    "ImagePath": "Assets/TaskIcon/icon_wzj.png",
+    "ImagePath": "Assets/TaskIcon/icon_wdgc.png",
     "PythonExePath": "/usr/bin/python3",
     "PythonScriptPath": "IoT/09-TemperatureHumiditySensor/TemperatureHumiditySensor_standard.py|IoT/13-TiltSensor/TiltSensor_standard.py|IoT/18-PressureSensor/PressureSensor_standard.py",
     "OutputResults": "温度(℃)|倾角|压力",
