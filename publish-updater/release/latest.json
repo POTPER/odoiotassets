@@ -1,0 +1,9 @@
+{
+  "product": "publish-updater",
+  "schema_version": 1,
+  "version": "1.0.0",
+  "package": "publish-updater.zip",
+  "size": 31649,
+  "mandatory": false,
+  "sha256": "de16a9747f03ffa9e4384a7cca0db75d6440a7da9ed75f3512b16b7401ca14d1"
+}

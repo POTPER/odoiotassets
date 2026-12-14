@@ -1,0 +1,3012 @@
+{
+  "schema_version": 1,
+  "platform": "rk",
+  "version": "2026.12.14.1",
+  "commit": "d9ef0d3bf8e6b03274be69be7e03b1e06ded7ac5",
+  "files": [
+    {
+      "path": "Assets/1.png",
+      "size": 98949,
+      "sha256": "b04d885f0bc61148ed9e3ccbd22dacc2aa31525b58b23ae8b9776ded7e830345",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/2.png",
+      "size": 76469,
+      "sha256": "e6ac4ad8c6c046550a7a76db706920c9d703905c23fef02ab227cf65c460b826",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/3.png",
+      "size": 96134,
+      "sha256": "4c54c062423d2d254456a4de6ec4a8d6c2789dc573c571381bc4494462ebc355",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/4.png",
+      "size": 1080928,
+      "sha256": "c2e06a8b391e5ab2a8d4625b6bdd42174d69aa09f119f1762514a179a5c5b400",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/AI.png",
+      "size": 875935,
+      "sha256": "e829e2e23d6bdc71f6a5ba15a586003f470720a1de2ee5d7727b5a632d42a57f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/AIoTBg.png",
+      "size": 924902,
+      "sha256": "9579dca38b66e4465720c8b5b81d567202c1dcb372594c574227954880ef39f4",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Code/ScorllBar.png",
+      "size": 129,
+      "sha256": "5001286c12842fcbaf106a4ac4404eba8baeeeba1134ac4d94f8c53443823f14",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Code/bg.png",
+      "size": 156707,
+      "sha256": "a32072db990ad471f23aea14d7c2f32ea8679710e164bb5f880e25c8e6aa8d62",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Code/bg01.png",
+      "size": 437,
+      "sha256": "5798a5254cd4eba070a1661e1cd155be6cc41a4b3ea1f3b5b48878c1333dd785",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Code/bg2.png",
+      "size": 436,
+      "sha256": "aedd327e923e932f5adf2b9f018496a6d4d55d07eb51900dbb3a036c7efee7e5",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Code/icon_1.png",
+      "size": 724,
+      "sha256": "1d9e08a209abd17d36ff07246076eda1cc804bdf3c9f127aee9144d9eef622dc",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Code/icon_2.png",
+      "size": 1014,
+      "sha256": "eb252bff61dddbd9805e1ee8478e8cd8d8303ee500be24ea7a4fb1a7537f31ef",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Code/icon_sanj.png",
+      "size": 179,
+      "sha256": "8639f5b29b4aead093d0d0598bb38fc8a62f20c0bbe82800bf0a21f0b797dc70",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Code/smallbg.png",
+      "size": 3332,
+      "sha256": "95cdcc001916451681a356d5b909b69c4fcaa7fae6fa210be881c02cc8aeeca2",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Code/zhbg.png",
+      "size": 156707,
+      "sha256": "a32072db990ad471f23aea14d7c2f32ea8679710e164bb5f880e25c8e6aa8d62",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_1.png",
+      "size": 40598,
+      "sha256": "4d4f7adaa4747867f6bd81007f52bdde26cc551d105278511bbda2f44a7350dc",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_10.png",
+      "size": 37486,
+      "sha256": "795363d2a524c1d77f62ab167f5a47f64816a4b2fe7da40867d280c10442120e",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_11.png",
+      "size": 38607,
+      "sha256": "29042be652411a046caaa5bc033d5db67302937cc5af4df4c66b737b3250c7f1",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_12.png",
+      "size": 40469,
+      "sha256": "1e8457cf26c9be17241bd9b1e41043c0a4e8fc03504e4e1d2041f9c4f9af01e2",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_13.png",
+      "size": 43732,
+      "sha256": "ac5eb9b8918b13d94fe883f205cef43784a7b7fd2faaf042117ccb8133f2770d",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_14.png",
+      "size": 101753,
+      "sha256": "18d903d0a916e27d45542c82f8d81fbc4d161d4d979d3dff127122781529e0b0",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_15.png",
+      "size": 50748,
+      "sha256": "21bc70f8789e1c41733dc21b38ee5b0a240356e2dfa7f886d92ba297f1d3cef0",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_16.png",
+      "size": 100425,
+      "sha256": "ac9411fd8f79649bc2517058355f3264c5031a92da283c78ed42684acb5dd441",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_17.png",
+      "size": 97010,
+      "sha256": "1884d75c666388178178d9cade0b61119a879d72fb3c859dba5f39d1470dbf33",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_2.png",
+      "size": 36649,
+      "sha256": "ab91fb9449c7156f21a94c0ad973efca4ad2ed200121799b9dd4649009ee1c72",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_3.png",
+      "size": 47891,
+      "sha256": "2632774ab7cf2878b0c01ef07de574e44536e3d45d5d579a1b330f4a74671dc8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_4.png",
+      "size": 34756,
+      "sha256": "8e9000bb040f7b450357637080fb35d392fef5080c7e7df8ea8d9f90004e3e2d",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_5.png",
+      "size": 39380,
+      "sha256": "bf9e6b7fbbc376814f8ffd6dde7061a2f3d2b781c576374e5f3c8506d34484de",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_6.png",
+      "size": 39681,
+      "sha256": "b176b5947f4805c4110398ae7790e6e21430c23b586c343a6e04053633c4d2a3",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_7.png",
+      "size": 10618,
+      "sha256": "62ef013816dd0c01fca1dc56125f9ac6dea7b402dc1afd2e04f17c72d9e80f45",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_8.png",
+      "size": 38371,
+      "sha256": "a64ec8f7c53aaf9c9ea580321cb37bb698ae9a4bc0b365725ff0ad04392d89af",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Device/pic_9.png",
+      "size": 37770,
+      "sha256": "77ed13c50001126e0f1e496a73e1e1d4635dda9d41f99d180202234d19418bf9",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/LED.png",
+      "size": 452225,
+      "sha256": "df93b7ec242bc75871a31dd05ece1a8dad52c3bcae49eb4990aa981bcb98cb54",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/OLED.png",
+      "size": 453111,
+      "sha256": "2a2ee164d4aca0ab811fa0823c0628502f82b3e5fbba98d302f4d5b79613da31",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/csb.png",
+      "size": 455453,
+      "sha256": "adb2fca33aef6ca0f6be3994c03f629ee3d332710b113351da04e357fe5051af",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/dz.png",
+      "size": 455453,
+      "sha256": "adb2fca33aef6ca0f6be3994c03f629ee3d332710b113351da04e357fe5051af",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/fb.png",
+      "size": 456564,
+      "sha256": "11ab003905a2f3941d71cd0e404f3c066e53688799800c33ab3b6900c453f090",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/fmq.png",
+      "size": 453366,
+      "sha256": "aa4594555b0fc5cb760ec739717e8df03d575708d6d6419a77c00be1d3afd4f6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/fs.png",
+      "size": 458496,
+      "sha256": "46faf9c3410a2df7617630a721ac9a584fba57d5f5768d8ce76ab8a528dde595",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/fx.png",
+      "size": 458496,
+      "sha256": "46faf9c3410a2df7617630a721ac9a584fba57d5f5768d8ce76ab8a528dde595",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/gx.png",
+      "size": 454052,
+      "sha256": "ed2401b7e06ba947a1faf09fc3911f7bc0fef676c337109cf7da322fb7dbb01c",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/hwzl.png",
+      "size": 450756,
+      "sha256": "e1e78019b6e37560e898ca36f86a372de6f8733e0e055c59f5e5d9fe4423b298",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/jdq.png",
+      "size": 453266,
+      "sha256": "41547c52627977967106e01699c30961e97048563c5798838ebdc4fec8113094",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/jg.png",
+      "size": 454566,
+      "sha256": "0eb5ae3c506d25f4ff47333508289bfcfa101b1bc16c1e63d77a1d32af1866fd",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/kqzl.png",
+      "size": 454840,
+      "sha256": "378f6a1ea43d60f14fbf8718b50040bb30c40c9c03658ba5dfc533a4ff5235f8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/qj.png",
+      "size": 453663,
+      "sha256": "91c8f57eb1bc9fd5e8275fe93c5389a5592c08b04c1d23e3c74e0b1cf8202d91",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/wsd.png",
+      "size": 452684,
+      "sha256": "1c78f8d550b6c9d5437543128b7d9d9a989d69388e67a3f3b1daf85b8d59f867",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/wy.png",
+      "size": 453915,
+      "sha256": "fe980c621e945af40566d5e9c69d228373cbc916ccb738c11e7ecd2b0ac5b064",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/yl.png",
+      "size": 451619,
+      "sha256": "e6ca1219d83e5e308ce47bbea4b321e84c9219dfcc7a60fb624b55a112eee1ce",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/yw.png",
+      "size": 453114,
+      "sha256": "b570aee478b94fe412f7bd6c4d622e18e45ee993873e72f686290b18d8b1728e",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/yybb.png",
+      "size": 456339,
+      "sha256": "d79da21b6044b6d32d50077121a6a347dfdb0d5154685fcd2cb7e390309dc725",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/DeviceConnect/zldj.png",
+      "size": 452015,
+      "sha256": "b9971b774a265b80c735a8124647d3ae5889f005abcd86ae6266ec07e59a6728",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Gaozhimo/1.png",
+      "size": 214,
+      "sha256": "0d8bd7414c4870ca58eb25c001f9b79780434a55a4b245db4926d8a8ae305310",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Gaozhimo/2.png",
+      "size": 150,
+      "sha256": "566d57bd0b61b548452435e777da55bff9a40819ae2719e1bc94c633a30a2e26",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Gaozhimo/3.png",
+      "size": 43148,
+      "sha256": "260bcdee868a58a7b4ed348aecb55c7d66400d04bee029ec273bcd6e40bee5fd",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Line/bigPoint.png",
+      "size": 1709,
+      "sha256": "b0e063903a21f8873768ec315909ad6ebad63cd472183340490016fb2263b441",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Line/hLine.png",
+      "size": 167,
+      "sha256": "33a1f84fb03f46412c61b2a451f640646bac2e1c3963e6b0c2645557db1241ad",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Line/smallPoint.png",
+      "size": 1167,
+      "sha256": "8aea5db4b1f8facff7c40ea1edda22433e6b4cafb864b69221a5d631bc53c2e8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Line/vLine.png",
+      "size": 170,
+      "sha256": "bb7a2083077e3ff4eeaa8207f14d57fbc0ed3f582ff35049ccbb228e434bd254",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/LoginBg.png",
+      "size": 749653,
+      "sha256": "173f9e06e656c63b0e766d124c0ae82574afba982c962e588893bd8a1ab7ac44",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/LoginBorder.png",
+      "size": 64490,
+      "sha256": "91e45e3533e485322d06682ef7e351f293ae74febeb609c7364534d4b7cea677",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Logo/icon_logo.png",
+      "size": 15723,
+      "sha256": "cd9d0c28093739b794eb80afd40487f1eb70be6ed95a16d4d7cd284c6e4594a1",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Logo/loadingVideo.png",
+      "size": 30618,
+      "sha256": "fb599058d3f62443151dada2c44725b3b2d9029819415522a9d39dabf46768cb",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Logo/logo.ico",
+      "size": 51346,
+      "sha256": "b95213ca67af354b3a057abf09ab15cc1651bafc79acf576a43b5abce9b0e199",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/1.png",
+      "size": 116953,
+      "sha256": "213a71dc43eb55c15d13ce56c767b8a795a9ed2af2f774ad4308202fc9f77cd9",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/10.png",
+      "size": 118756,
+      "sha256": "50f723240699f651016cebcfd390ed6e7d397cd62fcc1f24dd6b9a823ddeceee",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/11.png",
+      "size": 128131,
+      "sha256": "59f755cc60c936655d8dbd04ea6189ed1aab355e2eef8ca3519d446e917d5dc9",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/12.png",
+      "size": 115806,
+      "sha256": "509c44b6fdde495f8f71487408782aadafab89b38326caa781a993a49c23b86b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/13.png",
+      "size": 117895,
+      "sha256": "0fe73d6af57fc5a4953bdf978234e1e9561b28ac43699b25e5fc1eb9730e9a79",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/14.png",
+      "size": 115652,
+      "sha256": "aa36de508bb89825f40209d6647621d10462f1a7b98a2fe9a1034e6b6b8311f8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/15.png",
+      "size": 126429,
+      "sha256": "1559018b2cae4322e688a3991bb60b8f1d2f2a50cf8564c7d346c77d01b8ad8c",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/16.png",
+      "size": 127012,
+      "sha256": "72ee2ce2c716309acd8e0571e14b99816d7e65d8faca8c1b7650705bf288c386",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/17.png",
+      "size": 123938,
+      "sha256": "43217b39d4b1be5bfcd6b0f7f8539ba13db829f67305cdac9b4b0320d3b67a21",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/18.png",
+      "size": 107300,
+      "sha256": "c2c929752170c4c5c2f3a2588c1007e97c457a81b790e611aee45ee23745d064",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/19.png",
+      "size": 120521,
+      "sha256": "85ebf0d0ee10e9935d642673eeeb28311cf6ba59102f8e535a1e9d025dbcbf0e",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/2.png",
+      "size": 40790,
+      "sha256": "64bb8658a3ea678981190c1bb244418d7920454a7d1b0d55bb00f7d9692487bc",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/20.png",
+      "size": 132326,
+      "sha256": "9fee2fbebab00f9c45d9abecb545febc4cd3c03bda117721e097fe04d985e103",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/4.png",
+      "size": 136194,
+      "sha256": "fbbf799b82d9cbaac78ac81028d9d11b4e7f5e232889c94e443111b377d263ae",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/5.png",
+      "size": 76322,
+      "sha256": "81d23343d21efa1b99a7dc01e10e71d12fc3f2aa6e53cdaa122e3bf1677ea2dc",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/6.png",
+      "size": 131517,
+      "sha256": "1fbb07fafcc59cf502db00f391864f203410b22c57e6f2f40d841db66c082399",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/7.png",
+      "size": 116147,
+      "sha256": "ff5976e6b5964281487c6654e18f913aaa8916e3de52e35649e19acde0e1c4ca",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/8.png",
+      "size": 126729,
+      "sha256": "5d8a3ebe6b0a5f464e0a984cc4114293a5a5058355e71834842c2cf92789cf76",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/9.png",
+      "size": 58400,
+      "sha256": "216572405fd4ec5ca3e4b34d1221c49a90b3f3777a122a1d6e01f8e990ab2202",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/Imagebg.png",
+      "size": 38606,
+      "sha256": "a43eb546f4cfad3fb3d9fbcfc2081ef2c4aba781f4902a6d11cd413766dda2b3",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/bg.png",
+      "size": 472644,
+      "sha256": "55995aa4126a15f455ad62c1ee6e660403e9b7e59880bf81d1062f18df5f0982",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/blackBg.png",
+      "size": 5445,
+      "sha256": "dffed92ad8f3397677fc055ba7a97d4a3f33c72f12735dab6ca9a93b08f25059",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/icon_sbxn.png",
+      "size": 1792,
+      "sha256": "16312101e85a7cc8e417089af4624f06dfc9ba9bab17718001916f95c32d5666",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/icon_syjj.png",
+      "size": 1929,
+      "sha256": "01f466c06ddf8aa47ab3ee23e3e4f79eb07b405b1c43ae69e543f6d52f973cd4",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Overview/icon_txfs.png",
+      "size": 1514,
+      "sha256": "df3403ea64a728685bda32204b0cd4da91f158d4b0e2f042cd90e7f474199db8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/Select.png",
+      "size": 4903,
+      "sha256": "9fe152788840c3b7c5919e0f0fe1e3fc8a4404c1c24eaca9162b47e9bb7ffce9",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_account.png",
+      "size": 251,
+      "sha256": "7a9dae1d320e1f8fea0638a8f9e2ca2726f6e92ffbb20a8fb2c37c3357d382b0",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_aqm.png",
+      "size": 2647,
+      "sha256": "8ce982de81efc4e3070fe0237719ef7f849ad34071a3bf8ff52be0a990c514a3",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_cljc.png",
+      "size": 2822,
+      "sha256": "77689e83dea613b6497691a48203f3122bbecd7f8973d1e255a77e20e374e7e6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_crack.png",
+      "size": 1947,
+      "sha256": "e7154629bbd82cdd1943f5567fc239fdde890a778708a593ddf375e0613e6d9f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_csb.png",
+      "size": 3348,
+      "sha256": "76ebb528bbc2c69b3a69fe83bd532a84f46c219dc69eaab5edc0fc61ab9d5127",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_dz.png",
+      "size": 1729,
+      "sha256": "2121dae4fcdab904c1a0b375ec28835350961ec7a66e0c8e1ba06e6a56a703b0",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_fb.png",
+      "size": 1471,
+      "sha256": "e73cfd53497e8496d483fe44dd3faa819c18530107f62cebde49c20746b70f03",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_fgy.png",
+      "size": 1175,
+      "sha256": "ef4cbd35582957034343a7e142c305cb024c9edc1632a407f5c5eed2a3643d18",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_fmq.png",
+      "size": 4001,
+      "sha256": "99fd0a54418ced180047fb635bb62eba1cd44e4f4eb2a6e216f56fe08502d38c",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_fs.png",
+      "size": 2002,
+      "sha256": "8ae2d9c24b75b611967bdd660fdd81ecafe12e8b60129e2e4dcd0447cbcac1fb",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_fx.png",
+      "size": 1639,
+      "sha256": "cde74437edcaa2a021691e7a68882cf8d19a79367b857aa5fc0e64e23b6623d7",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_gdjn.png",
+      "size": 3017,
+      "sha256": "a92cc2dc6f85c06cde6cbc1c791b3394770e88c42560586d6d29125ef9fc9f44",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_gx.png",
+      "size": 2952,
+      "sha256": "86831b4717ae43e58aad752081213de9fe97011cf3c94da9c797a16feef73174",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_hj.png",
+      "size": 4161,
+      "sha256": "d2e66672008505473c765727efcf10ea48a15021b6519a382910dccb4f2a2a77",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_hw.png",
+      "size": 2665,
+      "sha256": "659bafe5ce24c0ad172380052ab42dcfad11d0fded2233912ab8d6ddc940d1f6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_jdq.png",
+      "size": 1223,
+      "sha256": "9c3878f1d535a64c7e5fdd526c96fffc201b44878f4e53f8144922b78a97d5fa",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_jg.png",
+      "size": 2868,
+      "sha256": "d8639dc1875787ba6e8a930dd89e561a9bd410592bc4d3827ef25194865eeb5a",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_lbfh.png",
+      "size": 2175,
+      "sha256": "8aabf99d3ba5ce845c391c727711bf8b4e552360abe1073447742da6e1ef0f5c",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_led.png",
+      "size": 953,
+      "sha256": "2c313b8a1e65c44861e60190c949b7de5b7e7161ae4c2f0a780140df1ca0118c",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_lwrl.png",
+      "size": 1857,
+      "sha256": "fbf33b7436cf193474482a32d092b9b5f63224aefee93aeff3f160465b900f05",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_mh.png",
+      "size": 2518,
+      "sha256": "7c59735e034a421ba4dd82c685e522388c8f7b8cb782c2b54967d6d79cd1c139",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_oled.png",
+      "size": 1408,
+      "sha256": "cc2914bcd56a5c1c07fe9ebc4f591a2fbf636d7a577d453b6504d0170a0ba6bd",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_pm.png",
+      "size": 4253,
+      "sha256": "a8c068a1b07e19129554ae2b9c67c9c1c26dbd1507cde00f4a74afac16cb45d0",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_pst.png",
+      "size": 411,
+      "sha256": "28a976d7d2b56b514e4fdafd59694a6e96228b17622a6acae30f691528c38294",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_qj.png",
+      "size": 2278,
+      "sha256": "d86087f027813814b353a8d143e4a6a4bd391f259fb853e5754f634afc18aa78",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_sgbj.png",
+      "size": 2562,
+      "sha256": "894241f0313aee10022823c5a7437e771f0513ab08adad4500ce694331def98d",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_wdgc.png",
+      "size": 2507,
+      "sha256": "d33936c1061f588886e93953cd474c3c96c5415e72f6daaa24b0e6b37a5ed3c7",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_wl.png",
+      "size": 3221,
+      "sha256": "429a862bf7118878bfe724eeae8cff2608fbc4f7738bfe0a3fff694866d8c026",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_wsd.png",
+      "size": 4146,
+      "sha256": "1410ff102f94657b86b10706cf4aa6c84e6aaa268bda164fb576630e989aa36b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_wy.png",
+      "size": 1421,
+      "sha256": "ac9f15048417786880fecbad8b4b97f51ce673b05b6fc1bee5d013731587c768",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_xcyh.png",
+      "size": 3525,
+      "sha256": "a3d023843f13431ffeb5516936f44f6992f06ca0506ae451e6263d92094f103c",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_yl.png",
+      "size": 4096,
+      "sha256": "863616933a9b644584add93ef17874292256c8aa0023aedb1a69a04be3bec914",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_yw.png",
+      "size": 2533,
+      "sha256": "f6ebbf0865cbeaef6a9f62d13a9f3989da108d1ff547b43bc8544c89ed75ed06",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_ywsb.png",
+      "size": 3842,
+      "sha256": "ce54d3c280597d0085a7052490a120915046546d7dc3b118b4da28e3d709e4e5",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_yybb.png",
+      "size": 2053,
+      "sha256": "b62e2bae3380c06a5ef91d891d1c092c150e5c59805b11c617e39bb935d53e5a",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_zigbee.png",
+      "size": 2974,
+      "sha256": "16cfe303e241ff320b1f660e72dc2ab8a3db274563d282399eea996e7b6ffbd6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TaskIcon/icon_zldj.png",
+      "size": 1326,
+      "sha256": "bfa6a8925263e694b532396a05e9073619a41758fcaac460c48d4c2728799cd8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/TipsBg.png",
+      "size": 2242,
+      "sha256": "f9af86e30d02d767d1bd898441e89fd3e926d026e0667a76e4368de38e780e59",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/ZHTrain/hjjc.png",
+      "size": 86890,
+      "sha256": "9c27ac9a41ffc7c431daaa8dd7466289c5f750d1a8b8c60b96c3074482b5dff7",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/ZHTrain/jnkz.png",
+      "size": 75099,
+      "sha256": "38ac50893d2d93193e6f9cf8fec7464b8e2ef46388f0327de401970c0bec0dea",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/ZHTrain/lbfh.png",
+      "size": 78455,
+      "sha256": "279fe4ee49824a70bf846bbaef0fecc8ab4615b9444e2f3d6fa5ad4603a98261",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/ZHTrain/tipsImage.png",
+      "size": 631510,
+      "sha256": "e8061aecd20754f1449b94199a02a6957aecf81fc52a39ec4e51640e332256d0",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/ZHTrain/wdgc.png",
+      "size": 82723,
+      "sha256": "cbdec94e0d2508247d041fa1354a7e3ee78034ad50c72ddc99a3bd83084658c1",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/ZHTrain/wzj.png",
+      "size": 1198552,
+      "sha256": "5ef77221bc3b2f621e75794f3e130c2d2fbd701fb4b6acb953ee100c9b302cee",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/ZHTrain/yhjc.png",
+      "size": 78167,
+      "sha256": "35d8d809bc19044f98c1ac7c32f0216a3e589d5c75c0cf9de5769d000fdff820",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/ZHTrain/zigbee.png",
+      "size": 113898,
+      "sha256": "8a35ee03d15d7bbba637c37279494de789b9f796db41e1d52561e89f16db9d28",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/avalonia-logo.ico",
+      "size": 176111,
+      "sha256": "df9262e2176d830bfbef5b5e1dfa12f91c89e8ecb764eee366c3352df371d665",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/back.png",
+      "size": 1039,
+      "sha256": "c58b1a059575c5f267b5912efa43801d86eaf2061c1a04b2663f44bc46010903",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/backLogin.png",
+      "size": 1134,
+      "sha256": "e85b1209d1f3171cce5cf75bdbb743fcdf357842cef98381e7b902ec6f760fa0",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/bf.png",
+      "size": 53215,
+      "sha256": "ee65ce36aa2c289ece40f9269a2c1b8778bde7d77a6286d179a6e71cb5aea6db",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/bg.png",
+      "size": 749653,
+      "sha256": "173f9e06e656c63b0e766d124c0ae82574afba982c962e588893bd8a1ab7ac44",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/bntt_tab_sel.png",
+      "size": 2429,
+      "sha256": "c4f8c63b0f247789bfc8c5cc73ca033c70bb32d4893ea3c8fc668310af1f2f77",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/eye.png",
+      "size": 857,
+      "sha256": "19e7232f6bb3b31fdfa664903e8d97b1d2b4762e077c85d5a5c9aadb2083a50b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/eye_off.png",
+      "size": 868,
+      "sha256": "621ee4b4d1b5d1d1a9e21de861df3cfb9f6bbb572ce9ed8b9f998cc7519e4373",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/hong.png",
+      "size": 2230,
+      "sha256": "521d54733d3d13dff2adc0322f90dd45d94e25ef65afc0c54ab060efe635598f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/icon_1.png",
+      "size": 3167,
+      "sha256": "d8b3bbe1fdfde937534a83838af987e1b67512e45de763ab46b8bf180b0d22f9",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/icon_2.png",
+      "size": 3306,
+      "sha256": "2df9f9deed14f0dd3388f63c5aad5b67f616b1b55597d3cc51f77bcd97d68a22",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/icon_close.png",
+      "size": 343,
+      "sha256": "934c5b2dafdb9480d82742325cc663be70fd6ee7a490a294fde667baf8f74aa8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/icon_jiant.png",
+      "size": 724,
+      "sha256": "f742360499919628b17e888a5c4d741cf67ab338427fa38426d81e6d28cbb179",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/icon_limit.png",
+      "size": 620,
+      "sha256": "720d6667d70fff347653d4ddd8292cab621cc043cde561ff7575ffe9a468aa5f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/icon_sanj.png",
+      "size": 179,
+      "sha256": "8639f5b29b4aead093d0d0598bb38fc8a62f20c0bbe82800bf0a21f0b797dc70",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/lv.png",
+      "size": 2328,
+      "sha256": "eada071c21fd00f0376fa65fb732229f5c39ba767c090b3d978b20e8cabbe0de",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/train.png",
+      "size": 1517381,
+      "sha256": "7e7e6e2a9f4947eaafc6f54799122c09d1039d141b828303b472df4031bb6f6b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/type.png",
+      "size": 1163502,
+      "sha256": "4cb3729a9372e0fb018881ce3bd15541d5afbd5695dbf1dfef053487b95de821",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/zbp.png",
+      "size": 8294,
+      "sha256": "2fb3f1307b2a45aca65f5f84531507dea2f0ff7dd9d076f23474350f80d6ddde",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/zbp2.png",
+      "size": 8605,
+      "sha256": "d80840f86077c1753ca028ea0c3e231987be93d005d98d1743ab9700bf17e99e",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/zhbg.png",
+      "size": 623369,
+      "sha256": "90a384d1618aedb67011d45da9741abdf6053d6f3c0e1abef2f5f820637d5edf",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/zhyy.png",
+      "size": 899489,
+      "sha256": "f066eabacbb67a64eb69617d3a52dab15c0139744e8dc8d94ddaab848895ee9d",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Assets/zz.png",
+      "size": 851,
+      "sha256": "f601c17aecea09397adceda24698994ed4683447319b3dbd5b4082a0874a19e5",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/01-LED_RGB/LED_RGB_Demo1.py",
+      "size": 8905,
+      "sha256": "384603c55b422c6e7a813c35cec7435475d3cbb0960879dffe64e54b59c16549",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/01-LED_RGB/LED_RGB_Demo4.py",
+      "size": 9706,
+      "sha256": "67433a04d2dd3d5eb5731d7d86154aefd8098ce52079469f3a195baad6dc0069",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/01-LED_RGB/LED_RGB_standard.py",
+      "size": 21551,
+      "sha256": "509cfd4af343d7893fb024806b09cda05529103fc35061c3155591ad22bb49ec",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/01-LED_RGB/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/01-LED_RGB/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/02-ActiveBuzzer/ActiveBuzzer_Demo1.py",
+      "size": 8074,
+      "sha256": "ca899c9e4486790876ded12df9fc2861811f079e161a62a91f8736258157b4aa",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/02-ActiveBuzzer/ActiveBuzzer_standard.py",
+      "size": 20909,
+      "sha256": "90eb713ca0fb695cfef2e9eb096614c8be5226a4928cabaf2fb9f6f5c1411be0",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/02-ActiveBuzzer/BRICS2026_Final_T2_Buzzer.py",
+      "size": 20552,
+      "sha256": "567011b2dcf26cf3f7f32f5461182cf27e94aeca54c54527a438a5b7a80bb4a9",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/02-ActiveBuzzer/BRICS2026_Shandong_T2_Buzzer.py",
+      "size": 20510,
+      "sha256": "12ba18c9ea145bacdb30d99536bd741216b54ebe890ffd561efb2eda6cc6e9d1",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/02-ActiveBuzzer/PWMController.py",
+      "size": 2177,
+      "sha256": "fc8497c435a36d4180bc9f75a5571c3f1ac8b983d990686bdab37591141e3f60",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/02-ActiveBuzzer/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/02-ActiveBuzzer/UdpPackage.py",
+      "size": 1018,
+      "sha256": "75e6decef45a5941c53206cf35439e77e69f349e69ed6419300dbce29b954791",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/03-1WayRelayModule/1WayRelayModule_Demo1.py",
+      "size": 6281,
+      "sha256": "ee08561955b13757e6ba607dfb78e9d2909ffb1f8e8a7a9948307d1d952f29e1",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/03-1WayRelayModule/RelayController.py",
+      "size": 3727,
+      "sha256": "5ada3201f509efa4c5e4a8eec5d835da1bded5a6d35a901c0a156ddb552bbf57",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/03-1WayRelayModule/RelayModule_standard.py",
+      "size": 18655,
+      "sha256": "2ebe20d0dac04ffcb5b98b16feeec16acede230a768231f2d0f4e0697beb0d40",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/03-1WayRelayModule/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/03-1WayRelayModule/UdpPackage.py",
+      "size": 1018,
+      "sha256": "75e6decef45a5941c53206cf35439e77e69f349e69ed6419300dbce29b954791",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/04-LaserSensor/LaserSensor.py",
+      "size": 13762,
+      "sha256": "9d6eee34de792e6d8ac32367371be372dd298c3e0b9c4341c4d6bc32bb153cd0",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/04-LaserSensor/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/04-LaserSensor/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/04-LaserSensor/VL53L0X_Demo1.py",
+      "size": 8189,
+      "sha256": "7fd692e69eeef3729984bbecdc5512f8cb9e23d3f18f6cd15ccb77a1e3891d35",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/04-LaserSensor/VL53L0X__standard.py",
+      "size": 12173,
+      "sha256": "ed72a3e979b5c3cd679f9861ff3bda12143297d635e006a9e2e7203035b5f8c5",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/05-MotorModule/MotorController.py",
+      "size": 3518,
+      "sha256": "a0541b2ec4edf060e61cb4b58a51ffd376b408b4ad1b10a9e5724098dff18f1f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/05-MotorModule/MotorModule_Demo1.py",
+      "size": 5545,
+      "sha256": "9f51d55f0a2b0444f8168bc1c1752d88bb0741a303b72951247b014ad4ac38c7",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/05-MotorModule/MotorModule_standard.py",
+      "size": 19129,
+      "sha256": "b4a492dacd702ca5ad1c8327cd600a98aba52944ec1bfb081f32e6c2ad130972",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/05-MotorModule/PWMController.py",
+      "size": 2177,
+      "sha256": "beb5f0dee55120026fd1f4f78568161743a462b702b5ba8ec3c37616c3ff0fa0",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/05-MotorModule/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/05-MotorModule/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/06-OLED/Font.ttf",
+      "size": 9768704,
+      "sha256": "f4ccbf1caf92f38ee8f8d63edf7cf78856fdf964982d719632ef3f6960ab9fea",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/06-OLED/OLEDSensor.py",
+      "size": 4804,
+      "sha256": "7c394fbbcbc022fa3583ba058b2ca516007eb64868eaa421b3880bc030f20d1c",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/06-OLED/OLED_Demo1.py",
+      "size": 6453,
+      "sha256": "a941d02072e13c6687f787492c8d2bb5c16e89528c5903514209c792d665f887",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/06-OLED/OLED_standard.py",
+      "size": 19752,
+      "sha256": "4b9b2dcb95641aaf02449c9d3733e697f0e9252cb6e59501cb4578a63feb5d64",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/06-OLED/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/06-OLED/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/06-OLED/pic.bmp",
+      "size": 896,
+      "sha256": "6eca81d77e3b59f812dbaf4df50c3ba0887ef97b6ef0bde6313ce4682cf939a8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/07-VoiceBroadcast/RS232Module.py",
+      "size": 2152,
+      "sha256": "ec10debd2cc8e6d638f7cec3ec2f7aa6abe621297514727455f5fd5d51767f05",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/07-VoiceBroadcast/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/07-VoiceBroadcast/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/07-VoiceBroadcast/VoiceBroadcast_Demo1.py",
+      "size": 5875,
+      "sha256": "17037fef5e7f7877d9725b27b0a7d1cae6d757092ca3aff8027f10a760253070",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/07-VoiceBroadcast/VoiceBroadcast_Demo2.py",
+      "size": 5724,
+      "sha256": "6fb63a33aecf654deee9a5cd5d04dfe363c6e5cd0fb39038a671396cc7a5d45b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/07-VoiceBroadcast/VoiceBroadcast_standard.py",
+      "size": 19218,
+      "sha256": "888028a8435fa8c854404a7ba132cfc697c40e232145ba284304cf706c7c6ff8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/07-VoiceBroadcast/VoiceSensor.py",
+      "size": 1059,
+      "sha256": "14bc8fae5e216e7510edf7170a38a7c6c42db562613591e9d2f940da217b0686",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/08-InfraredGratingSensor/INIOController.py",
+      "size": 1287,
+      "sha256": "380592f116b2b57d1400d9887c6bd54ff56837aebae8d971de4c28ed75a5362b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/08-InfraredGratingSensor/InfraredGratingSensor_Demo1.py",
+      "size": 6016,
+      "sha256": "e4c1b54ef36b42c0313681dab1182ce98699427db101bffb16b01f0eb3f4f65f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/08-InfraredGratingSensor/InfraredGratingSensor_standard.py",
+      "size": 17228,
+      "sha256": "8c3778947d4b5c05d376c4b0a2e82b608cfe88f283abefe4d39f55d9a0243b7b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/08-InfraredGratingSensor/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/08-InfraredGratingSensor/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/09-TemperatureHumiditySensor/BRICS2026_Final_T1_Temp.py",
+      "size": 23259,
+      "sha256": "6ea9b5324980a5908cd9c50ac8509f4b2510f66841db16c8cefe433f5ea2fdb9",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/09-TemperatureHumiditySensor/BRICS2026_Shandong_T1_Temp.py",
+      "size": 23179,
+      "sha256": "f0edc38a45ed5d0d6d09614e434c6a8d2da7f47ffdedfdd94fcb43d090f2e540",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/09-TemperatureHumiditySensor/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/09-TemperatureHumiditySensor/TempHumiSensor.py",
+      "size": 7507,
+      "sha256": "d06cabc643437562aaed6fb056f9a245ad3c4c39f77786c631e4593fa9850e62",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/09-TemperatureHumiditySensor/TemperatureHumiditySensor_Demo1.py",
+      "size": 4312,
+      "sha256": "5da2ac324b294ff23c97917da962d60d01f9769aabddec6fa94fd4ff0dc190d8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/09-TemperatureHumiditySensor/TemperatureHumiditySensor_Demo10.py",
+      "size": 14266,
+      "sha256": "6f45bbfbd91093dac0149c0a13de5bcda0b757e033f35b8a5dd094c1545c824f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/09-TemperatureHumiditySensor/TemperatureHumiditySensor_Demo20.py",
+      "size": 26887,
+      "sha256": "e9b9b58ed821e79d1abb8d2eb3a04cb216c38675b08ef8847ec37f0595c57f17",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/09-TemperatureHumiditySensor/TemperatureHumiditySensor_standard.py",
+      "size": 20491,
+      "sha256": "058a9ca0bba6c21384dde1a7e59ed87bc20963796f021fe88ce80d4194afff92",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/09-TemperatureHumiditySensor/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/10-LightSensor/BH170Sensor.py",
+      "size": 3904,
+      "sha256": "3e8e6eb0da2a0dad61c889a9ea206475e90fcd300102af52136d321abe992fd1",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/10-LightSensor/BRICS2026_Final_Sample2_Light.py",
+      "size": 1462,
+      "sha256": "2f6c2c72f58e8c96e1cf322651072a76e97d351a66dd4388d93ba6812998b15f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/10-LightSensor/BRICS2026_Final_Sample3_Light.py",
+      "size": 1717,
+      "sha256": "bda27363a39889d2479a8d19c202d8f33348620168048a70dc1aedcdbd06e079",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/10-LightSensor/BRICS2026_Final_Sample_Light.py",
+      "size": 2651,
+      "sha256": "3714022de0549aed91f11360f18cd585785bf08e9b7fa2b605f81eb6f5adf466",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/10-LightSensor/BRICS2026_Final_Sample_Light_anser.py",
+      "size": 3633,
+      "sha256": "4e05d434286adfdf410078c5adfb86b6a66e9a42e75ecb708fc47f452bf4ef00",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/10-LightSensor/LightSensor_OPT3001_Demo1.py",
+      "size": 11165,
+      "sha256": "48819554110bb833a829250df36aa8a4ca7ba06c1a90450223e4c49b2c6704b5",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/10-LightSensor/LightSensor_standard.py",
+      "size": 18915,
+      "sha256": "8c61f676050c10fc8b0662f7c0ef1e31a9a154a36e53d5525aeb16401cfce2f7",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/10-LightSensor/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/10-LightSensor/UdpPackage.py",
+      "size": 643,
+      "sha256": "f8ed76e4581e2df888929114bdb3cfcf822168c74d77dcf80443b88335ca28a8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/10-LightSensor/light_rgb_support.py",
+      "size": 10372,
+      "sha256": "90de5b8138b51bda52daf6ab48393fd31233aaf442d17a4a5a1a6be3d2550f8d",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/10-LightSensor/light_teaching_support.py",
+      "size": 18647,
+      "sha256": "06576728e0e8cbbb8bf2a09ccb7c18163fec5be6dda3ec44c70afb76781bdfdc",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/10-LightSensor/tools/check_device.py",
+      "size": 1443,
+      "sha256": "f6749d6ddcb9811d43f50abd1a92e02a209526ec651a3c47fb995d82e614e001",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/11-NoiseSensor/NoiseSensor.py",
+      "size": 2424,
+      "sha256": "46123d98080c1407cb96b2cbc74c7effa961061dc479a8527382472e0f6bdc65",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/11-NoiseSensor/NoiseSensor_Adaptive.py",
+      "size": 9395,
+      "sha256": "d3fa0863dc34f59ff0666d156299235f536783bb4a5397ca7f8d180f62c94a61",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/11-NoiseSensor/NoiseSensor_Adaptive_Answer.py",
+      "size": 1343,
+      "sha256": "8513ad3f4560c290e2344c2b0317a5164e1f8510b59fcb16b22e1c201e162ae8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/11-NoiseSensor/NoiseSensor_Demo1.py",
+      "size": 4224,
+      "sha256": "e8518354fc9a232ddafc809eca2614c0b4150faccfdb337e8749c862dc52fd2a",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/11-NoiseSensor/NoiseSensor_Teaching.py",
+      "size": 14710,
+      "sha256": "3527b13bd120fb8c2c2c75513e08db558fb5a170e5222af887f0f49684b83940",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/11-NoiseSensor/NoiseSensor_standard.py",
+      "size": 18443,
+      "sha256": "903a700e31291b27dc1cdd2755e688cafb986b7563099dfcbb988eb97b021e4b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/11-NoiseSensor/RS232Module.py",
+      "size": 2152,
+      "sha256": "ec10debd2cc8e6d638f7cec3ec2f7aa6abe621297514727455f5fd5d51767f05",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/11-NoiseSensor/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/11-NoiseSensor/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/12-SmokeSensor/INIOController.py",
+      "size": 1287,
+      "sha256": "380592f116b2b57d1400d9887c6bd54ff56837aebae8d971de4c28ed75a5362b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/12-SmokeSensor/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/12-SmokeSensor/SmokeSensor.py",
+      "size": 13549,
+      "sha256": "3ff4c44800f18b7f987aca6c0703756aa2294b041c0d118c759ea9d3773f969a",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/12-SmokeSensor/SmokeSensor_Demo1.py",
+      "size": 6014,
+      "sha256": "1c9fdcf770e84c9c35adc51b56750c042b8df3c377f9887075c8f337c1f7aa61",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/12-SmokeSensor/SmokeSensor_standard.py",
+      "size": 16720,
+      "sha256": "19e9f7b0301f88456be142586ccddf2752404d20fd00ed42860378582c5095a4",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/12-SmokeSensor/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/12-SmokeSensor/config.py",
+      "size": 579,
+      "sha256": "bcd6789ab3d6122f545953c694c8dba0fb0c012a9b5bd59c1a4d7a62a2e6bdcd",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/13-TiltSensor/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/13-TiltSensor/TiltSensor.py",
+      "size": 2878,
+      "sha256": "52f4a990a0e01348d78de7f0f0f72c085053120cd43ebcfe20052730170a66ab",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/13-TiltSensor/TiltSensor_Demo1.py",
+      "size": 5723,
+      "sha256": "0d318b16edab093bf72fcc8f79bec777d6ee24e5d260694614d09c2552b9568a",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/13-TiltSensor/TiltSensor_standard.py",
+      "size": 14991,
+      "sha256": "030270ef9cfaf406dae684b55038d978f46e269777c4c78e3268e9e8ee864e49",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/13-TiltSensor/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/14-AirQualitySensor/AirQualitySensor.py",
+      "size": 944,
+      "sha256": "0572d3932fd4fdae52e9d95010053dbeb41e38663722a5d72e77d8e129a210a9",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/14-AirQualitySensor/AirQualitySensor_Demo1.py",
+      "size": 7932,
+      "sha256": "2daf9bce9b894f4c7e52dc1839a89e8f8ee5d704a9faa5525b77ef63374d8493",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/14-AirQualitySensor/AirQualitySensor_standard.py",
+      "size": 12618,
+      "sha256": "6a0f2e0c3e0bca077bd309439b9fcd6b50ba14874eda93674746a02c0dd2dcac",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/14-AirQualitySensor/RS232Module.py",
+      "size": 2152,
+      "sha256": "ec10debd2cc8e6d638f7cec3ec2f7aa6abe621297514727455f5fd5d51767f05",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/14-AirQualitySensor/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/14-AirQualitySensor/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/15-WindDirectionSensor/RS232Module.py",
+      "size": 2152,
+      "sha256": "ec10debd2cc8e6d638f7cec3ec2f7aa6abe621297514727455f5fd5d51767f05",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/15-WindDirectionSensor/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/15-WindDirectionSensor/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/15-WindDirectionSensor/WindDirectionSensor.py",
+      "size": 6347,
+      "sha256": "e27b67bf8994028fd5f6181688a97eef55ee613b431d485c505fb4bc2ecefe96",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/15-WindDirectionSensor/WindDirectionSensor_Demo1.py",
+      "size": 4911,
+      "sha256": "251655b548823ec8f51769893c672ad36918435d2c3d730bd65cbaf125d2fdea",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/15-WindDirectionSensor/WindDirectionSensor_standard.py",
+      "size": 14089,
+      "sha256": "963247fec84d17e0ade890e48cf614b75d8ed2b982edbf7357eae8ad0a200e7f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/15-WindDirectionSensor/WindDirectionSpeedSensor_Demo1.py",
+      "size": 6156,
+      "sha256": "03ae84a9a0fccf490c15751b063c0505485521fb2eda0aabedca119428e6c703",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/16-WindSpeedSensor/RS232Module.py",
+      "size": 2152,
+      "sha256": "ec10debd2cc8e6d638f7cec3ec2f7aa6abe621297514727455f5fd5d51767f05",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/16-WindSpeedSensor/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/16-WindSpeedSensor/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/16-WindSpeedSensor/WindSpeedSensor.py",
+      "size": 5539,
+      "sha256": "e856150a04671d4f420ca8e38a516f755116402a225a1f41a63f1d5898cb00bf",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/16-WindSpeedSensor/WindSpeedSensor_Demo1.py",
+      "size": 3690,
+      "sha256": "95cbf9cf3dc7197c431763829276d4feff65bc6a20f3dadfd0d40a9b18956f58",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/16-WindSpeedSensor/WindSpeedSensor_standard.py",
+      "size": 13279,
+      "sha256": "4e5cd8c8cd356c18cd82a05d936537687b41b9c8793f8abcc76251d57e023ea9",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/17-Mp3Player/Mp3Player_standard.py",
+      "size": 18947,
+      "sha256": "607ce761a8427cbc19f3bcba55fa40db4ce4090807e0eadb3892034fb324fce5",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/17-Mp3Player/PlayerSensor.py",
+      "size": 1842,
+      "sha256": "74428b946d4d92196def66efaf53d1f9c062937706395ad0a69c23ab9a8b9931",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/17-Mp3Player/Player_Demo1.py",
+      "size": 5469,
+      "sha256": "2f9f1b36d527cb06230cb04af24c9b8803249382373833d08eacc38589108099",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/17-Mp3Player/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/17-Mp3Player/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/18-PressureSensor/PressureSensor.py",
+      "size": 8178,
+      "sha256": "66476465864ec93b1a387da08899307cadea708d3b3490c1794077c377cc582d",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/18-PressureSensor/PressureSensor_Demo1.py",
+      "size": 2377,
+      "sha256": "6899817beb9d6a9f71680ee65b30904f64c60856b836fdd79360073b33a65c0a",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/18-PressureSensor/PressureSensor_standard.py",
+      "size": 15607,
+      "sha256": "9ada631c321b89a918fd1fa59e1f94f1c073f40e0ae80e8ebd2bc190e2862196",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/18-PressureSensor/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/18-PressureSensor/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/18-PressureSensor/config.py",
+      "size": 406,
+      "sha256": "10dd04990f3a1653459d725e279cad30b690e50c4b29561f0f94108e2774b9fe",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/19-Ultrasound/RS232Module.py",
+      "size": 2152,
+      "sha256": "ec10debd2cc8e6d638f7cec3ec2f7aa6abe621297514727455f5fd5d51767f05",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/19-Ultrasound/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/19-Ultrasound/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/19-Ultrasound/UltrasoundSensor.py",
+      "size": 950,
+      "sha256": "c104ad37a1cc122a59b063af1767d53d588f3a95d0ad7d1d2a8fcec85b113c1d",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/19-Ultrasound/Ultrasound_Demo1.py",
+      "size": 8208,
+      "sha256": "a6fbce589cf758878cd6a77c57d053dab366d9cb355436e781f5882a16b5bd2f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/19-Ultrasound/Ultrasound_standard.py",
+      "size": 13135,
+      "sha256": "22d9d44794633555d5420945ae617839e58481c197e82526e0a03fc5b09b2224",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/20-zigbeerecv/GpioController.py",
+      "size": 713,
+      "sha256": "12b988de435bd55c6890f63c6a2e40e56b3826ccd75e2769d0f3919323d0b7e4",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/20-zigbeerecv/RS232Module.py",
+      "size": 2152,
+      "sha256": "ec10debd2cc8e6d638f7cec3ec2f7aa6abe621297514727455f5fd5d51767f05",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/20-zigbeerecv/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/20-zigbeerecv/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/20-zigbeerecv/VoiceSensor.py",
+      "size": 846,
+      "sha256": "0e66f8ff58023ff8d1ac31c2f1c52e92f526515675b062653b2186732eb72d06",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/20-zigbeerecv/zigbeeSensor.py",
+      "size": 1386,
+      "sha256": "2c074ebe6ff71deb67c4d85d898c769460736b908e95549f0ad8ae17336019c5",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/20-zigbeerecv/zigbee_Demo1.py",
+      "size": 5379,
+      "sha256": "28218cc1c22a69b5d8a840f1c14ec323b5d1de756783d8655c068ce2bdf6b4bf",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/21-zigbeesend/GpioController.py",
+      "size": 713,
+      "sha256": "12b988de435bd55c6890f63c6a2e40e56b3826ccd75e2769d0f3919323d0b7e4",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/21-zigbeesend/RS232Module.py",
+      "size": 2152,
+      "sha256": "ec10debd2cc8e6d638f7cec3ec2f7aa6abe621297514727455f5fd5d51767f05",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/21-zigbeesend/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/21-zigbeesend/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/21-zigbeesend/VoiceSensor.py",
+      "size": 846,
+      "sha256": "0e66f8ff58023ff8d1ac31c2f1c52e92f526515675b062653b2186732eb72d06",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/21-zigbeesend/zigbeeSensor.py",
+      "size": 1386,
+      "sha256": "2c074ebe6ff71deb67c4d85d898c769460736b908e95549f0ad8ae17336019c5",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/21-zigbeesend/zigbee_Demo1.py",
+      "size": 5131,
+      "sha256": "1a2979522effd5a41cee47a244a707e86b142d424af0dda3383b75026aa673d0",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/22-LiftingLoadSensor/LiftingLoadSensor.py",
+      "size": 6391,
+      "sha256": "afa2ca44853b503d0e6519a36e5388e0362b7b8bdcfc0da7383290b25e43550e",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/22-LiftingLoadSensor/LiftingLoadSensor_Demo1.py",
+      "size": 4106,
+      "sha256": "11b9c6adf602688fb77364f9c12ce02f73d8a6a420acde2ca5a4d2b6828b2411",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/22-LiftingLoadSensor/LiftingLoadSensor_standard.py",
+      "size": 16760,
+      "sha256": "bb3aad6b29f24e0196ab86cb971c26a4c7806e40c71427e34fd27925e5ff4710",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/22-LiftingLoadSensor/RS232Module.py",
+      "size": 2152,
+      "sha256": "ec10debd2cc8e6d638f7cec3ec2f7aa6abe621297514727455f5fd5d51767f05",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/22-LiftingLoadSensor/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "IoT/22-LiftingLoadSensor/UdpPackage.py",
+      "size": 725,
+      "sha256": "0a276ce05b757967b3928055eb6022a2a70bb270401e5a35bfa81a6a9904d266",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "PythonHdmi.py",
+      "size": 2989,
+      "sha256": "78c943def8933a296d96c8a9a9af3a1d8959a07cae4dcd838d37d8cbb99d7b75",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "Pythonuu.py",
+      "size": 2982,
+      "sha256": "8c9ebb2a653843a8efec5ddd4c9ba3660be8ee8df43b65842d94f93487b6eb12",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/Arial-Unicode.ttf",
+      "size": 23278008,
+      "sha256": "876af2cd4854644e7f3e7feb2f688997fdb3343c6df6693611209c9dfb47ccec",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/BRICS2026_Final_T3_ZoneFire.py",
+      "size": 47265,
+      "sha256": "a708ea0b2d19176c3d1da9589ff7ae4681ce6abab486ce4c1ee5bedb37a0ae7c",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/BRICS2026_Final_T3_ZoneFire_answer.py",
+      "size": 47350,
+      "sha256": "d7db41f965ce3c6e721e0be1cd8cee1c2ec739440c22cbdab1637c720d34c460",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/Fire_Seg_standard.py",
+      "size": 50140,
+      "sha256": "229209192212a62710f216051af33226f617c0bf391d7bbd1259b56774382ab4",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/box_smoother.py",
+      "size": 4292,
+      "sha256": "46dab68caa6485b05d4c053bd60d7dafc1777010a810b2ab8ed06f028b668ec3",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/detector.py",
+      "size": 26666,
+      "sha256": "3dd403d93dbc45f6c6de50d3f0f3ff1c4831d4c19c9000f9919d735398a004d1",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/fire_tracker.py",
+      "size": 7663,
+      "sha256": "98cf140f8cd90ff263cfe11ba0683174e3a907d78530a96d5d04c240765d068b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/io_helpers.py",
+      "size": 2952,
+      "sha256": "e8c7ea36413a4516d0cb1cda7ad305456541a87ed569437e0b5b652a96ff38bb",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/model/fire_yolo26.json",
+      "size": 528,
+      "sha256": "90f18758508814c034898381faf07e6baf7b6c4ec160c449ef79c7d7dc6f6ace",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/teaching_support.py",
+      "size": 13865,
+      "sha256": "77b0fd64a244b020ab93832ea821f0ce65bf48358a6310d856020eaa601f16ce",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/testimg/fire1.jpg",
+      "size": 149665,
+      "sha256": "cf776c0109147316c129dd0b8d7a47432bee0cc5ba4949a1da09fa6370eba75f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/testimg/fire2.jpg",
+      "size": 1454154,
+      "sha256": "391bf100234d30ff74bec38811fddf8e345b1bdac6d66fe68721c802745b0f98",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/testimg/fire3.jpg",
+      "size": 4253,
+      "sha256": "98afb2fad61159ed6e424c0abaf8311121788e403e9999185df7458b6327c219",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/tools/check_device.py",
+      "size": 33659,
+      "sha256": "52479d9be9f9bf8dae9c46ccae10d1db13d6580d6ba8fa529b25287437527dcd",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/tools/model_conversion/labels.example.json",
+      "size": 18,
+      "sha256": "36d4eb7f5976b006f7218b68aef5d18bb69acd578c80f355f3d32e409dcfbd0a",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/tools/model_conversion/prepare_model.py",
+      "size": 23573,
+      "sha256": "37f47efb10563112bcf4b636b1133cfa4587c73e75951c6f1bb196a72b28d517",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/video_pipeline.py",
+      "size": 11110,
+      "sha256": "6d0788ee75561776f6f9a6ec646c4e7d1445d90c00f899b57a5718d980b6d979",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Fire_Seg/zone_teaching_support.py",
+      "size": 14247,
+      "sha256": "10b3ffd2e5d9cb4acaaa899df6e27948d6e0bd41573223361ac365696a372e18",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/UdpPackage.py",
+      "size": 621,
+      "sha256": "17b4a548fed51223803223aef857ca8b0239ed741f36cd27b93d9932ad2c6213",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/dataset_utils.py",
+      "size": 6093,
+      "sha256": "26554bc09f3c34d619e558eb12e41f86e15e0342f8c7dc0cffde05a9530d616c",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/det.py",
+      "size": 5207,
+      "sha256": "7c6ac9cfb3219f4e96359cb01f55c05dc740d26d7ca742ba3c152a10f670b843",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_1.jpg",
+      "size": 468895,
+      "sha256": "829006347b1eda1734f0c142dcb7036b08dd4a94c08fc18b49ec5b1a113cdef8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_10.jpg",
+      "size": 360318,
+      "sha256": "3306949b764b1e110c63b9d91e9307474c4fdbaf701601f788c67c2186303d75",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_11.jpg",
+      "size": 331508,
+      "sha256": "144727e258fdc65c547799d66aec7c63c236568d668310b5f208d602c5f1682d",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_12.jpg",
+      "size": 315390,
+      "sha256": "3c0e7db9254e45a343903ab975656b9f778aaaf349eb44ad50bf650b4fbd9ce8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_13.jpg",
+      "size": 423290,
+      "sha256": "c5792695d4faa074f1ff116d2990114db3b8aa95bf129f0b76b1e63d69fe81e3",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_14.jpg",
+      "size": 238312,
+      "sha256": "7fb3b3576da121645c19b652522e1cb279f95320555df69e17cfdd6d21069729",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_15.jpg",
+      "size": 321405,
+      "sha256": "f7b3b02f7abe9e95f722ffc00b59d9142d356d9c7de9ab3ac48e1b3c93409069",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_16.jpg",
+      "size": 288532,
+      "sha256": "c63016082e4465a3d7a051b6ff1ea4ded25a763270150414e321a292dc60db5a",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_17.jpg",
+      "size": 361860,
+      "sha256": "e11f3f4aec3267ba085933a405e6682eb5af37329bb3265be99f5e5d27557ebf",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_18.jpg",
+      "size": 319585,
+      "sha256": "917b3fa720a97a84ec68eea9b8ac66688bd41421cc78321028c78a2b332df99b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_19.jpg",
+      "size": 422558,
+      "sha256": "618edfa938852558447d78a5700efb6b581aed56c66bbdebe07c8d9ceaf83a06",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_2.jpg",
+      "size": 447482,
+      "sha256": "be02a4bc4e58c33a6ed36ff9e6a779524fec510521ea3d3452c9204bc051170f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_20.jpg",
+      "size": 276735,
+      "sha256": "0f00fbffc90e7fea22825ee28114b5fc021aea516f3b2db4fd3bd5b4f4fc0dbf",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_21.jpg",
+      "size": 293453,
+      "sha256": "93a736e20a68ec10abe0b5b4314023f2ae6447ecb7dd03a386428db82472bc05",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_22.jpg",
+      "size": 335843,
+      "sha256": "79a199bd16ce1c0ead21f5238e9508e32ffbb6ea4aa749a5251381beeb8622be",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_23.jpg",
+      "size": 7025248,
+      "sha256": "d133ae1a10a7c8371608e996c7eb7eb5a597e9cdbba5875795e590e2adfe7478",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_24.jpg",
+      "size": 6357520,
+      "sha256": "d871d59a693f50142c6a093a06ea8cf75a74271b0b866611bd4a43be7dc893bf",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_25.jpg",
+      "size": 7547578,
+      "sha256": "e3efcd3f29a9cc3f00237f607a48e7fbc465cf0969cfa8e7b0572c2a5d962ea3",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_3.jpg",
+      "size": 249118,
+      "sha256": "7107f4f3298705d8e0d0d7bc98d38946ac8ee3f37f72a773adc5844aa5642cc2",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_4.jpg",
+      "size": 401494,
+      "sha256": "14010580b0009c45ec091b1b9746247ec9c622b48b3e0a741d8a7a6f8f2c0685",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_5.jpg",
+      "size": 5222874,
+      "sha256": "b95724abbe518ad8cc53206880237b71d51f2bb49abb2c31f7adf53180d46247",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_6.jpg",
+      "size": 390970,
+      "sha256": "7facbb0969dee8137b1ab5150a091fb4194b6ffc8f86caf1445d1580c80fd8be",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_7.jpg",
+      "size": 328718,
+      "sha256": "7ebb1e12ad92fad361e6c4d58459a7433e68e33d11043c52841a85d5d3b7fce3",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_8.jpg",
+      "size": 396396,
+      "sha256": "1d6ec41b48a1a7a1a9d842e35b6ba590952c4846034c8b9681a16ae131f50b9e",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/plate_9.jpg",
+      "size": 492378,
+      "sha256": "cc41046f01527dafc28857f06acb1db96f65d574916426c8b81c25d5cf0c3d44",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/img/test.jpg",
+      "size": 2795,
+      "sha256": "89c13222840585702a46cca4b2fb08a91854b7bdd633c3939530d4cd3e29c256",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/lib/Arial.Unicode.ttf",
+      "size": 23278008,
+      "sha256": "876af2cd4854644e7f3e7feb2f688997fdb3343c6df6693611209c9dfb47ccec",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/main.py",
+      "size": 14840,
+      "sha256": "db87a0e11c889bae49c920d9cfe02ba4a95394b5590816d8bc7fcc674b081c3f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/plate_core.py",
+      "size": 6753,
+      "sha256": "c4ed345305dba420cb562dc47322c63b65962f3743bdb74fea691c5ab9d38536",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/rknn_executor.py",
+      "size": 2046,
+      "sha256": "424b5725a132422e038a29c36344bc0e8cbd5cb886f1fdaa1796a42ea8025e56",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Plate_Rec/tests/test_plate_core.py",
+      "size": 4455,
+      "sha256": "e42a1208fcc94024909258e1d9792155ef4e812616dcb57d2cd0a46e162dadd1",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Smoke_Det/CHYoloModule.py",
+      "size": 13308,
+      "sha256": "69b9d6b8a851e1c1a512dfc0d14ac59cc74218156deb98ff87fdd912c59f18fc",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Smoke_Det/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Smoke_Det/UdpPackage.py",
+      "size": 723,
+      "sha256": "34dd8ac617658c0aa84c2f295ba946bccec6560824ac7ade4679988ffa027230",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Smoke_Det/det_inference.py",
+      "size": 18599,
+      "sha256": "05b9cef3352adadc09ebe4b25d7e3670e9c62e2bf953414657b817c333566577",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/Smoke_Det/testimg/smoke1.jpg",
+      "size": 48880,
+      "sha256": "2c512ea6a84abd239be382cfcc7c84612923cdae67e2c379f86585bcae3bff4b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/face/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/face/UdpPackage.py",
+      "size": 621,
+      "sha256": "17b4a548fed51223803223aef857ca8b0239ed741f36cd27b93d9932ad2c6213",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/face/facedetectmod.py",
+      "size": 12192,
+      "sha256": "ed55fde9bcf08d6fef3966c675c55ce299a6588c500773c1fc76fa4f1455f06b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/face/images/1.jpg",
+      "size": 2752713,
+      "sha256": "c5c6b0b26c91e63b17c14b4d403421ba493a90238619a34e1cbf2f904b5b0e8f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/face/images/Howard.jpg",
+      "size": 381229,
+      "sha256": "86e9da51e4de3740e89645baa2a78df38b7d30fbe1f868f4390c44689ed05302",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/face/images/Leonard.jpg",
+      "size": 422745,
+      "sha256": "0ba8b4dd4e879082bccb16a4d0ab1e644c14569568f217cc6f2b49e1f81cd557",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/face/images/Penny.jpg",
+      "size": 531247,
+      "sha256": "3ae3b7964b82d2dce7a4c00d6e10b811181a845a8086fb15ae3e79890a4805c8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/face/images/Raj.jpg",
+      "size": 637414,
+      "sha256": "1baccb3b9b543ccedd146cf35a6e1253867c4ba6e8b38cfcb0ed56cd343a2b74",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/face/images/Sheldon.jpg",
+      "size": 460161,
+      "sha256": "f01313394cf608a4bf326f4ea306d8a2155cd7612f37c9a2bcbc294f06ea2700",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/face/images/leijun.jpg",
+      "size": 13694,
+      "sha256": "822fd8df47c33046e2fac67b6f0bf07f84bd44087e92eaf3cf57b1d83628e4bd",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/face/test_video.py",
+      "size": 31730,
+      "sha256": "f27545d1a1f7966cb9158a10af2be76d08046704f47fef8abad6ca136ef6ba2b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/fgy/CHYoloModule.py",
+      "size": 13308,
+      "sha256": "69b9d6b8a851e1c1a512dfc0d14ac59cc74218156deb98ff87fdd912c59f18fc",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/fgy/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/fgy/UdpPackage.py",
+      "size": 723,
+      "sha256": "34dd8ac617658c0aa84c2f295ba946bccec6560824ac7ade4679988ffa027230",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/fgy/fgy.py",
+      "size": 18470,
+      "sha256": "19ebb53c8a16a2558274894510ea9b2c0440865a06bfe9e52619fcd21c417477",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/fgy/test1.jpg",
+      "size": 104872,
+      "sha256": "8745a6d31908021f8b49c4bee3ec557dd6a6fddebf9ecda1c49a4ed15ade291a",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/BRICS2026_Final_Sample_hat.py",
+      "size": 29480,
+      "sha256": "328413a0acb8dd74495abffeb6e9d7e749b84a5c76447424c1dd35051dd60fcc",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/BRICS2026_Shandong_T3_Helmet.py",
+      "size": 75550,
+      "sha256": "e1b6107ae1e7025aea05764048fc054355ad54683d6846a32346fd71f29cee65",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/CHYoloModule.py",
+      "size": 12995,
+      "sha256": "5e897afb90adb8ad4d8ab8e57c5ad17c8a38d3a94b6b06046d4c8789533a49fe",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/Hat_standard.py",
+      "size": 74613,
+      "sha256": "fdef69508f1e877b09f17885333d22accfa44c3a834017466f3c4f37a49e2cc8",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/SensorModule.py",
+      "size": 2305,
+      "sha256": "100d944fa61b42eb8b5f075dbdfe8eb99c3b4c10e6d017b355045dd7e7ccb3d6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/UdpPackage.py",
+      "size": 1125,
+      "sha256": "bc2e916af8f1429250e1204f8deda9bc59df96e2af5f58f331b79d08edec2aba",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/hat.py",
+      "size": 25291,
+      "sha256": "8847703f1e3cc78a2db6f9ae8dd09b04c8c616cf0df8541e87b303aa0d96d8b6",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/hat2.py",
+      "size": 33636,
+      "sha256": "81d97b6d3de78881543e631c9996b0c78474228408912f8ac47721ba9c33bb3c",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/hat3.py",
+      "size": 35574,
+      "sha256": "baf31ad3c983935cc4ed9151fdd075ff1c304504c4727ff6c4c3f0fe78d6c734",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/hat4.py",
+      "size": 39123,
+      "sha256": "49fd349e34e2d5c0f90518670894f8f955e4be91d7f3c06e917662fdcdb2c4c9",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/hat6.py",
+      "size": 36214,
+      "sha256": "87ff7de1e0df72b6bd8471fa9c6fc58580323eb1fea5c3ed7f0a20981d1fd0f0",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/hat7.py",
+      "size": 30918,
+      "sha256": "b3c7e34c5c5a733d87e0eeaef551df46f43fafc09618decc6c9d4ed12736525f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/hat8.py",
+      "size": 36074,
+      "sha256": "6bc584763ab00f782db3cb10f5bc46c1bf20dc93793795ba41b2f3bf37035cba",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/hat9.py",
+      "size": 7971,
+      "sha256": "ba759dc56bc8c6fdc3af2bbcc22cd37a7a7fde688d8e5d860e705b25099afeae",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/hat_Jetson.py",
+      "size": 15658,
+      "sha256": "b425eba582a803f16e78da075073142f1d67e58e8e3a763f91c9cdad4f4aa84a",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "app/hat/testimg/test1.jpg",
+      "size": 104872,
+      "sha256": "8745a6d31908021f8b49c4bee3ec557dd6a6fddebf9ecda1c49a4ed15ade291a",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/2026金砖总决赛/CodeSampleTuorialInfo.json",
+      "size": 38844,
+      "sha256": "b3a162515a14983ef8973db7308cf6e19a4208f7be2160b44855de9e9a4b52af",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/2026金砖总决赛/TrainOverviewInfo.json",
+      "size": 22779,
+      "sha256": "ea609a6a166c1c9e8a65978eaebd62ed8c6cdc6d42a1ee813c05ea9d0b204c0b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/2026金砖总决赛/TrainTaskInfo.json",
+      "size": 1650,
+      "sha256": "2b7d8c778eca8105c14bc72886cf36fb5fface23b0a325808cc0ee9017d8b375",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/2026金砖省赛（山东）/CodeSampleTuorialInfo.json",
+      "size": 38844,
+      "sha256": "b3a162515a14983ef8973db7308cf6e19a4208f7be2160b44855de9e9a4b52af",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/2026金砖省赛（山东）/TrainOverviewInfo.json",
+      "size": 22779,
+      "sha256": "ea609a6a166c1c9e8a65978eaebd62ed8c6cdc6d42a1ee813c05ea9d0b204c0b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/2026金砖省赛（山东）/TrainTaskInfo.json",
+      "size": 1672,
+      "sha256": "097ce119071d07b85ae11b3eb9b756639bcddc899054cc94e66bccc44868eae0",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/2026金砖赛前培训/CodeSampleTuorialInfo.json",
+      "size": 38844,
+      "sha256": "b3a162515a14983ef8973db7308cf6e19a4208f7be2160b44855de9e9a4b52af",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/2026金砖赛前培训/TrainOverviewInfo.json",
+      "size": 22779,
+      "sha256": "ea609a6a166c1c9e8a65978eaebd62ed8c6cdc6d42a1ee813c05ea9d0b204c0b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/2026金砖赛前培训/TrainTaskInfo.json",
+      "size": 1075,
+      "sha256": "55c33996984b57a7bc90b3c26f36f69be2eba310a19030fa283a37b5c345d181",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/CodeSampleTuorialInfo（biaozhun）.json",
+      "size": 38844,
+      "sha256": "b3a162515a14983ef8973db7308cf6e19a4208f7be2160b44855de9e9a4b52af",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/CodeSampleTuorialInfo（bisai）.json",
+      "size": 38844,
+      "sha256": "b3a162515a14983ef8973db7308cf6e19a4208f7be2160b44855de9e9a4b52af",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/Standard/CodeSampleTuorialInfo.json",
+      "size": 38844,
+      "sha256": "b3a162515a14983ef8973db7308cf6e19a4208f7be2160b44855de9e9a4b52af",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/Standard/TrainOverviewInfo.json",
+      "size": 22779,
+      "sha256": "ea609a6a166c1c9e8a65978eaebd62ed8c6cdc6d42a1ee813c05ea9d0b204c0b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/Standard/TrainTaskInfo.json",
+      "size": 16560,
+      "sha256": "7e264c617d9582510e29ff0406ee82edb26b7747fe1197f7bd3210d1a4ad3c35",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/TrainTaskInfo-full.json",
+      "size": 18201,
+      "sha256": "669e57096e177487d69e19bd61fd96bea4def5b42201f24f1ab8be0c8efdd67f",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/TrainTaskInfo_bisaiban.json",
+      "size": 16583,
+      "sha256": "570d5835ff6137d47423ed2eabaf6c84804fe5050010cdc142fc02eb87f31e65",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/TrainTaskInfo_jiaofuban.json",
+      "size": 16583,
+      "sha256": "570d5835ff6137d47423ed2eabaf6c84804fe5050010cdc142fc02eb87f31e65",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/versions.json",
+      "size": 132,
+      "sha256": "ec3a88cd7dbf5b36530d5f13223f5792bca2c96a62cdcfae792bee88dcba124b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/烟台职业/CodeSampleTuorialInfo.json",
+      "size": 38844,
+      "sha256": "b3a162515a14983ef8973db7308cf6e19a4208f7be2160b44855de9e9a4b52af",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/烟台职业/TrainOverviewInfo.json",
+      "size": 22493,
+      "sha256": "36e58cd46c2ee1d2ea5c8ff30c9777c3226958fbad250ef24877e357167bff62",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/烟台职业/TrainTaskInfo.json",
+      "size": 16623,
+      "sha256": "fc15aec3bd2d3618c94236c28610c6271a651655580ebe7b8aa9c25761345945",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/福建农职/CodeSampleTuorialInfo.json",
+      "size": 38844,
+      "sha256": "b3a162515a14983ef8973db7308cf6e19a4208f7be2160b44855de9e9a4b52af",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/福建农职/TrainOverviewInfo.json",
+      "size": 22938,
+      "sha256": "613998c9be1042e94bdf209343c54a9dc18fd597cffc01983eb26dcb141e2c45",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/福建农职/TrainTaskInfo.json",
+      "size": 18254,
+      "sha256": "cf93e077984352d06429eb571e07af539655245b8203a0a9693004f896de705a",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/赛事版本1/CodeSampleTuorialInfo.json",
+      "size": 38844,
+      "sha256": "b3a162515a14983ef8973db7308cf6e19a4208f7be2160b44855de9e9a4b52af",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/赛事版本1/TrainOverviewInfo.json",
+      "size": 22779,
+      "sha256": "ea609a6a166c1c9e8a65978eaebd62ed8c6cdc6d42a1ee813c05ea9d0b204c0b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "config/赛事版本1/TrainTaskInfo.json",
+      "size": 16603,
+      "sha256": "5cb09eb1bc468e8fb5a23d68e998b0ce7667cfe5601a9eb7e8800b10867756a2",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "hdmi-logo.png",
+      "size": 9888,
+      "sha256": "55df01b786ec3b1865739cb38896ec7f7f35d57ea510e2ecafc44a1dd60ae9d3",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "logo_AIoT.png",
+      "size": 649849,
+      "sha256": "3a138b217dada6f2fff9ca07bfcb762442a2791f94847a77307169b8b183ce9b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "pmdevsever/2026金砖总决赛/CodeSampleTuorialInfo.json",
+      "size": 38844,
+      "sha256": "b3a162515a14983ef8973db7308cf6e19a4208f7be2160b44855de9e9a4b52af",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "pmdevsever/2026金砖总决赛/TrainOverviewInfo.json",
+      "size": 22779,
+      "sha256": "ea609a6a166c1c9e8a65978eaebd62ed8c6cdc6d42a1ee813c05ea9d0b204c0b",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "pmdevsever/2026金砖总决赛/TrainTaskInfo.json",
+      "size": 1650,
+      "sha256": "2b7d8c778eca8105c14bc72886cf36fb5fface23b0a325808cc0ee9017d8b375",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "pmdevsever/replace_pmdevserver.py",
+      "size": 6932,
+      "sha256": "4759456941806897d74ff9634b3962624c5dc5bf4dec35b4f706b4ea7590210d",
+      "mode": "0644",
+      "action": "sync"
+    },
+    {
+      "path": "version.png",
+      "size": 81162,
+      "sha256": "e9be9698daa1f3843ebb285402208b39d712c5d5d0e4b4e9e29e59923e245d9f",
+      "mode": "0644",
+      "action": "sync"
+    }
+  ],
+  "delete": []
+}
