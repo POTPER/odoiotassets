@@ -10,6 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from tools.packaging.legacy.core import Engine, Source, SyncError, load_profile, read_json, scan
 from publish_switcher.sync.formats import DEFAULT_EXTENSIONS, NO_EXTENSION, inventory, normalize_extensions
 from publish_switcher.repositories.generate import generate
+from publish_switcher.common.settings import read_settings, save_settings
 
 
 class FileFormatTests(unittest.TestCase):
@@ -37,6 +38,65 @@ class FileFormatTests(unittest.TestCase):
         generate(self.original, self.repo, 'rk', 'RK', '1', **kwargs)
         source = Source(local=self.repo)
         return source, load_profile(source, read_json(self.repo / 'catalog.json')['profiles'][0])
+
+    def test_only_old_saved_defaults_migrate_and_new_opt_out_persists(self):
+        settings = self.base / 'settings.json'
+        old = ['.py', '.JSON', '.ttf']
+        settings.write_text(json.dumps({'file_extensions': old, 'other': 1}), encoding='utf-8')
+        self.assertEqual(read_settings(settings)['file_extensions'], list(DEFAULT_EXTENSIONS))
+        self.assertEqual(read_json(settings)['file_extensions'], old)
+        save_settings(settings, {'file_extensions': old})
+        self.assertEqual(read_settings(settings)['file_extensions'], old)
+        self.assertEqual(read_settings(settings)['other'], 1)
+        for custom in (['.py', '.json'], ['.ttf', '.jpg'], [], ['.py', '.json', '.ttf', '.otf']):
+            settings.write_text(json.dumps({'file_extensions': custom}), encoding='utf-8')
+            self.assertEqual(read_settings(settings)['file_extensions'], custom)
+
+    def test_image_defaults_cover_nested_files_and_respect_manual_selection(self):
+        names = ['images/logo.' + ext for ext in ('PNG', 'jpg', 'JPEG', 'webp', 'bmp', 'gif', 'ico', 'svg', 'tif', 'tiff', 'avif')]
+        for name in names:
+            self.write(self.original, name, name.encode())
+        self.write(self.original, 'movie.mp4', b'video')
+        self.write(self.target, names[0], b'old')
+        source, manifest = self.build()
+        engine = Engine(self.target)
+        self.assertEqual(Engine(self.target, extensions=['.py']).preview(manifest)['changes'], [])
+        engine.apply(manifest, source, mode='incremental')
+        self.assertEqual((self.target / names[0]).read_bytes(), b'old')
+        for name in names[1:]:
+            self.assertEqual((self.target / name).read_bytes(), name.encode())
+        self.assertFalse((self.target / 'movie.mp4').exists())
+        self.assertEqual(engine.preview(manifest)['changes'], [('替换', names[0])])
+
+    def test_old_metadata_only_image_is_reported_before_any_changes(self):
+        self.write(self.original, 'images/icon.png', b'new')
+        self.write(self.target, 'images/icon.png', b'old')
+        self.write(self.original, 'main.py', b'print(1)')
+        source, manifest = self.build(extensions=['.py'])
+        engine = Engine(self.target)
+        with self.assertRaisesRegex(SyncError, '仅记录了元数据'):
+            engine.apply(manifest, source)
+        self.assertEqual((self.target / 'images/icon.png').read_bytes(), b'old')
+        self.assertFalse((self.target / 'main.py').exists())
+
+    def test_image_only_rollback_and_redo_leave_local_photos_alone(self):
+        self.write(self.original, 'photo.jpg', b'new')
+        self.write(self.original, 'added.png', b'added')
+        self.write(self.target, 'photo.jpg', b'old')
+        self.write(self.target, 'local.jpg', b'keep')
+        source, manifest = self.build()
+        engine = Engine(self.target)
+        engine.apply(manifest, source)
+        self.assertEqual((self.target / 'local.jpg').read_bytes(), b'keep')
+        self.write(self.target, 'later.png', b'captured')
+        Engine(self.target, extensions=['.py']).restore()
+        self.assertEqual((self.target / 'photo.jpg').read_bytes(), b'old')
+        self.assertFalse((self.target / 'added.png').exists())
+        self.assertEqual((self.target / 'later.png').read_bytes(), b'captured')
+        engine.restore()
+        self.assertEqual((self.target / 'photo.jpg').read_bytes(), b'new')
+        self.assertEqual((self.target / 'added.png').read_bytes(), b'added')
+        self.assertEqual((self.target / 'later.png').read_bytes(), b'captured')
 
     def test_inventory_counts_remote_files_and_normalizes_case(self):
         self.write(self.original, 'fonts/中文.TTF', b'\x00\x01font')

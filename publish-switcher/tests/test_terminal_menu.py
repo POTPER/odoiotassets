@@ -8,6 +8,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import test_cli
 from publish_switcher.repositories.generate import generate
+from publish_switcher.sync.formats import DEFAULT_EXTENSIONS
 
 
 class TerminalMenuTests(unittest.TestCase):
@@ -23,10 +24,11 @@ class TerminalMenuTests(unittest.TestCase):
         options = self.repository()
         saved = self.base / 'format-settings.json'
         with patch('publish_switcher.cli.menu.settings_path', return_value=saved):
-            result, output, errors = self.menu(['13', '1', '3', '0', '0'], options)
+            ttf = str(DEFAULT_EXTENSIONS.index('.ttf') + 1)
+            result, output, errors = self.menu(['13', '1', ttf, '0', '0'], options)
         self.assertEqual(result, 0, errors)
         data = json.loads(saved.read_text(encoding='utf-8'))
-        self.assertEqual(data['file_extensions'], ['.json', '.py'])
+        self.assertEqual(data['file_extensions'], [ext for ext in DEFAULT_EXTENSIONS if ext != '.ttf'])
         self.assertEqual(data['format_inventory']['id'], 'rk')
         self.assertIn('.ttf', output)
         self.assertFalse((self.target / 'missing.json').exists())

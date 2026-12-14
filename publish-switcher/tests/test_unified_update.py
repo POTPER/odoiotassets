@@ -61,6 +61,26 @@ class UnifiedUpdateTests(unittest.TestCase):
         mock.start()
         self.addCleanup(mock.stop)
 
+    def test_startup_and_one_click_sync_images_with_default_formats(self):
+        (self.source / "Assets").mkdir()
+        (self.source / "Assets/logo.PNG").write_bytes(b"new")
+        (self.source / "app/hat/icon.jpg").write_bytes(b"icon")
+        (self.target / "Assets").mkdir()
+        (self.target / "Assets/logo.PNG").write_bytes(b"old")
+        (self.target / "student_data/camera.jpg").write_bytes(b"photo")
+        self.fixture()
+        result = self.update(extensions=None, startup=True)
+        self.assertTrue(result["success"], result)
+        self.assertIn(".png", result["publish_extensions"])
+        self.assertEqual((self.target / "Assets/logo.PNG").read_bytes(), b"new")
+        self.assertEqual((self.target / "app/hat/icon.jpg").read_bytes(), b"icon")
+        self.assertEqual((self.target / "student_data/camera.jpg").read_bytes(), b"photo")
+        (self.target / "Assets/logo.PNG").write_bytes(b"old")
+        with patch.object(Source, "download", side_effect=AssertionError("should reuse")):
+            self.assertEqual(self.update(extensions=None)["changes"], 1)
+            self.assertEqual((self.target / "Assets/logo.PNG").read_bytes(), b"new")
+            self.assertEqual(self.update(extensions=None)["changes"], 0)
+
     def test_one_click_selects_rk_strictly_and_preserves_other_formats(self):
         self.fixture()
         events = []

@@ -1,12 +1,16 @@
 """同步格式选择。
 
-默认 .py / .json / .ttf；工程师可勾选 .rknn 等。未选格式在严格更新中保留。
+默认同步脚本、配置、字体及常用图片；工程师可勾选 .rknn 等。
 """
 import re
 from pathlib import PurePosixPath
 
 
-DEFAULT_EXTENSIONS = (".json", ".py", ".ttf")
+PREVIOUS_DEFAULT_EXTENSIONS = (".json", ".py", ".ttf")
+IMAGE_EXTENSIONS = frozenset({
+    ".avif", ".bmp", ".gif", ".ico", ".jpeg", ".jpg", ".png", ".svg", ".tif", ".tiff", ".webp",
+})
+DEFAULT_EXTENSIONS = tuple(sorted(IMAGE_EXTENSIONS.union(PREVIOUS_DEFAULT_EXTENSIONS)))
 LEGACY_EXTENSIONS = (".json", ".py")
 NO_EXTENSION = "<none>"
 

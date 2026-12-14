@@ -287,6 +287,25 @@ class GuiTests(unittest.TestCase):
             self.assertEqual(ui.pages.select(), str(ui.config_page))
             connect.assert_called_once()
 
+    def test_upgrade_from_old_defaults_runs_image_check_once_after_restart(self):
+        from publish_switcher.gui.startup import StartupWindow
+        from publish_switcher.sync.formats import DEFAULT_EXTENSIONS
+        from unittest.mock import Mock
+        window = Mock()
+        window.app.file_extensions = DEFAULT_EXTENSIONS
+        old = dict(success=True, target="publish", restart=False)
+        StartupWindow.finish_resume(window, old)
+        window.app.target.set.assert_called_once_with("publish")
+        window.start.assert_called_once_with()
+        window.finish.assert_not_called()
+        new = dict(old, publish_extensions=list(DEFAULT_EXTENSIONS))
+        StartupWindow.finish_resume(window, new)
+        window.finish.assert_called_once_with(new)
+        window.app.file_extensions = (".json", ".py")
+        StartupWindow.finish_resume(window, old)
+        window.finish.assert_called_with(old)
+        window.start.assert_called_once_with()
+
     def test_startup_failure_is_brief_and_retry_opens_program_page_without_publish(self):
         window = tk.Toplevel(self.root)
         self.addCleanup(lambda: window.destroy() if window.winfo_exists() else None)
@@ -680,6 +699,8 @@ class GuiTests(unittest.TestCase):
             with patch.object(app, 'CONFIG', settings):
                 dialog = self.ui.files_view.show_formats(read_json(manifest_path))
                 self.assertTrue(dialog.format_variables['.ttf'].get())
+                self.assertTrue(dialog.format_variables['.png'].get())
+                self.assertTrue(dialog.format_variables['.jpg'].get())
                 self.assertFalse(dialog.format_variables['.otf'].get())
                 dialog.format_variables['.ttf'].set(False)
                 dialog.format_variables['.otf'].set(True)

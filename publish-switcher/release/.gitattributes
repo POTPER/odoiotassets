@@ -1,0 +1,2 @@
+# Objects are addressed by SHA-256 of the exact bytes in the installer ZIP.
+objects/* -text -diff

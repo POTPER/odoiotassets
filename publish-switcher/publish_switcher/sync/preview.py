@@ -14,9 +14,10 @@ def preview(engine, manifest, cancel=None, mode="strict", actual=None, sync_perm
         raise SyncError("更新模式应为 incremental 或 strict。")
     if engine.target.is_symlink():
         raise SyncError("目标不能是符号链接。")
+    manages = engine.file_scope(manifest, _restore)
     if actual is None:
-        actual = engine.scope_scan(engine.target, cancel) if engine.target.exists() else {}
-    desired = {e["path"]: e for e in manifest["entries"] if e["type"] == "file" and engine.manages(e["path"])}
+        actual = engine.scope_scan(engine.target, cancel, manages) if engine.target.exists() else {}
+    desired = {e["path"]: e for e in manifest["entries"] if e["type"] == "file" and manages(e["path"])}
     changes, downloads, notices, comparison = [], 0, [], []
     planned_objects = set()
     for path, entry in desired.items():
@@ -49,7 +50,7 @@ def preview(engine, manifest, cancel=None, mode="strict", actual=None, sync_perm
             if not reusable and object_key not in planned_objects and not engine.cached(entry, cancel):
                 downloads += entry["size"]
                 planned_objects.add(object_key)
-    local_only = [path for path, old in actual.items() if old["type"] == "file" and engine.manages(path) and path not in desired]
+    local_only = [path for path, old in actual.items() if old["type"] == "file" and manages(path) and path not in desired]
     comparison += [{"path": p, "status": "仅本地", "incremental": "保留", "strict": "删除"} for p in local_only]
     if mode == "strict":
         changes += [("删除", path) for path in local_only]
@@ -65,7 +66,7 @@ def preview(engine, manifest, cancel=None, mode="strict", actual=None, sync_perm
             notices.append(("仅提示：远端为空，保留本机", e["path"]))
     remote_paths = {e["path"] for e in manifest["entries"]}
     notices += [("仅提示：本地额外文件，保留", p) for p, old in actual.items()
-                if old["type"] != "directory" and not engine.manages(p) and p not in remote_paths]
+                if old["type"] != "directory" and not manages(p) and p not in remote_paths]
     included = set(desired) if mode == "strict" else set(desired) - set(actual)
     return {"changes": sorted(changes, key=lambda x: x[1]), "download_bytes": downloads, "mode": mode, "sync_permissions": bool(sync_permissions),
             "extensions": list(engine.extensions),

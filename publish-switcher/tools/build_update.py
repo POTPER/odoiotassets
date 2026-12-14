@@ -127,7 +127,7 @@ def build(root, output, url):
                                     "url": https_url(url), "package_file": archive.name, "size": temporary.stat().st_size,
                                     "sha256": hashlib.sha256(temporary.read_bytes()).hexdigest(),
                                     "files": file_manifest, "files_url": urllib.parse.urljoin(url, "objects/"),
-                                    "notes": "修复 Ubuntu 启动时更新小窗不可见，窗口显示后再开始检查更新。"})
+                                    "notes": "启动和一键更新默认同步常用图片，补齐缺失图片并替换内容变化的同名图片，保留本地独有图片。"})
         with tempfile.NamedTemporaryFile(dir=output, prefix="manifest-", suffix=".tmp", delete=False,
                                          mode="w", encoding="utf-8") as stream:
             temporary_manifest = Path(stream.name)

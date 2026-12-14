@@ -14,7 +14,7 @@ from publish_switcher.cli.common import get_engine, permission_policy, profiles,
 from publish_switcher.sync.diagnostics import diagnose_file, format_report, comparison_self_test
 from publish_switcher.configuration.versions import CONFIG_NAMES, format_comparison
 from publish_switcher.sync.assets import AssetsEngine, format_preview as assets_report
-from publish_switcher.sync.formats import normalize_extensions, inventory, describe, label
+from publish_switcher.sync.formats import DEFAULT_EXTENSIONS, normalize_extensions, inventory, describe, label
 from publish_switcher.version import VERSION
 
 
@@ -36,7 +36,7 @@ def parser():
     p.add_argument("--log-file", help="日志文件，默认 ~/.config/publish-switcher/logs/switcher.log")
     p.add_argument("--local-catalog", help="本地资源仓库的 catalog.json")
     p.add_argument("--offline", action="store_true", help="只使用已缓存的方案")
-    p.add_argument("--extensions", help="同步格式，逗号分隔；默认读取设置或 .py,.json,.ttf；无扩展名用 <none>")
+    p.add_argument("--extensions", help="同步格式，逗号分隔，默认读取设置或 {}，无扩展名用 <none>".format(",".join(DEFAULT_EXTENSIONS)))
     sub = p.add_subparsers(dest="command", required=True)
     sub.add_parser("list", help="列出可用方案和 ID")
     formats = sub.add_parser("formats", help="读取远端方案格式、数量和大小，可保存格式选择")
@@ -71,7 +71,7 @@ def parser():
         command.add_argument("--profile", required=True, help="方案 ID，例如 jetson 或 rk")
         command.add_argument("--version", help="指定版本；多个缓存版本时必须提供")
         command.add_argument("--mode", choices=("incremental", "strict"), default="incremental",
-                             help="incremental 只补齐缺失（默认）；strict 替换差异并删除所选格式的多余文件")
+                             help="incremental 只补齐缺失（默认），strict 替换差异并删除所选格式的多余文件，保留本地独有图片")
         permission_options(command)
         if name == "sync":
             command.add_argument("--yes", action="store_true", help="已检查并确认所选更新模式")
@@ -273,7 +273,7 @@ def main(argv=None):
             if preview["blocker"]:
                 raise SyncError(preview["blocker"])
             if args.command == "sync":
-                detail = "增量更新：只补齐缺失，已有文件跳过，本地多余文件保留。" if args.mode == "incremental" else "严格更新：替换、删除所选格式内的差异和多余文件（勾选 JSON 时包括生效配置和结果）。"
+                detail = "增量更新：只补齐缺失，已有文件跳过，本地多余文件保留。" if args.mode == "incremental" else "严格更新：替换差异并清理多余文件，保留本地独有图片。勾选 JSON 时包括生效配置和结果。"
                 detail += "\n同步格式：" + describe(engine.extensions)
                 detail += "\n权限策略：" + ("严格同步仓库权限；增量不改已有文件。" if sync_permissions else "保留已有文件权限，新文件使用仓库权限。")
                 confirm(args, detail + "请先退出相关任务。")

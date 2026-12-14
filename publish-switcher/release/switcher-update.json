@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "product": "publish-switcher",
-  "version": "2026.11.26.3",
+  "version": "2026.12.14.1",
   "url": "https://gitee.com/potper/odoiotassets/raw/main/publish-switcher/release/publish-switcher.zip",
   "package_file": "publish-switcher.zip",
-  "size": 31969207,
-  "sha256": "e9c0c95180507dcbc77b59c6fdc71a17a1a95b39b83bf3e82f37e5958d4851b6",
+  "size": 31970618,
+  "sha256": "907fa52e3d726c91090e38c8bffb37903a6d0557002c69191d0c76abe13a9d1f",
   "files": [
     {
       "path": "README.md",
-      "size": 65979,
-      "sha256": "221359208802a3900e05bae60ced7bb4a0267631493d8c0e7a3692702ed2ba40",
+      "size": 66749,
+      "sha256": "aa33a1c40e331afa9ff7366019b9c0aff48539368e4abd77cdd9e10950ddfa4f",
       "mode": 420
     },
     {
@@ -903,14 +903,14 @@
     },
     {
       "path": "publish_switcher/cli/main.py",
-      "size": 18850,
-      "sha256": "0808729f1e75dd85def302a63a80400afdcd5aac7c9686adcdda8a7ced2129b6",
+      "size": 18925,
+      "sha256": "5fdc11d108a36d67be35cc4bc1c9635292c54100a71dd3026e45af3b87c31383",
       "mode": 420
     },
     {
       "path": "publish_switcher/cli/menu.py",
-      "size": 22298,
-      "sha256": "353bf30f6a563b60045d6e8ccb851fba84d0fee996dfbdd6e737d06d3bd11a6e",
+      "size": 22316,
+      "sha256": "4c9cad8386e76ffab56a8481294ba79e90db7e79a5cb7966cc952b0b45dfd8f3",
       "mode": 420
     },
     {
@@ -951,8 +951,8 @@
     },
     {
       "path": "publish_switcher/common/settings.py",
-      "size": 623,
-      "sha256": "bf2f7fe17bb6e25e78d73920c1aafdf4faa868287339406126dd5df054a3d88b",
+      "size": 1289,
+      "sha256": "915892985c8314fbe945b24af9a7a97c101bb6f96db8f83f2f7b30cd0190637f",
       "mode": 420
     },
     {
@@ -1029,8 +1029,8 @@
     },
     {
       "path": "publish_switcher/gui/pages/files.py",
-      "size": 19385,
-      "sha256": "150fdb7a2becacd7601a8280f49fc83fa253f604752c9b6f4917cf8da508604d",
+      "size": 19478,
+      "sha256": "5514744aad2cf26ffdda65fe3de125f472b0bd0647db50bcaf05f3b34b0fb213",
       "mode": 420
     },
     {
@@ -1047,8 +1047,8 @@
     },
     {
       "path": "publish_switcher/gui/startup.py",
-      "size": 10746,
-      "sha256": "c40d449d182ce7389e3bd2a9525e850b8666deefcc21dc36af6791d838ef631e",
+      "size": 11311,
+      "sha256": "bb967fd880e8af3f7aa939929e47df4e4d77cc6931b951c7352661711c46727e",
       "mode": 420
     },
     {
@@ -1125,8 +1125,8 @@
     },
     {
       "path": "publish_switcher/repositories/generate.py",
-      "size": 6414,
-      "sha256": "24f6be0007951e1c90b60c38de384b41d582ae553e7c5f039fa64f1833a6985b",
+      "size": 6457,
+      "sha256": "cffdffb2a4de8de567831c631d045537b507a6ff70c7884660503cc91c757a24",
       "mode": 420
     },
     {
@@ -1173,14 +1173,14 @@
     },
     {
       "path": "publish_switcher/sync/engine.py",
-      "size": 19118,
-      "sha256": "f70a80af7fddfa98015da0bd8f13728e637a4732ac9181faf8ab21fb7d96cd44",
+      "size": 20418,
+      "sha256": "074ac2f44828f8afe17f441108e42f93d28519b7d938c34d392565f242b8b1e0",
       "mode": 420
     },
     {
       "path": "publish_switcher/sync/formats.py",
-      "size": 1812,
-      "sha256": "5999da3352d13b97e339578edef2127e1332920764cf82b70f227177529619c7",
+      "size": 2026,
+      "sha256": "4d4f0e4c62a8a6ff0580ea198787bdc6ac70d42f5ecf32298e4198ba301429d5",
       "mode": 420
     },
     {
@@ -1203,8 +1203,8 @@
     },
     {
       "path": "publish_switcher/sync/preview.py",
-      "size": 4470,
-      "sha256": "140eb563b4fd3c2ae436185f26cc5000d1adddb32b0bbba61b645ed59efb4dda",
+      "size": 4510,
+      "sha256": "183f85e225f470130fb365f4a8ebeb863eab51877c46859919b7825939746101",
       "mode": 420
     },
     {
@@ -1263,14 +1263,14 @@
     },
     {
       "path": "publish_switcher/updates/unified.py",
-      "size": 13580,
-      "sha256": "fd193ebba303b04f952059c7f92b46d3b3d6c6a3a447efa64f9275ad1677b9ad",
+      "size": 13652,
+      "sha256": "76f3bc88ca3eae279580b6bc029cae3085ade647be0664229755c5ea25c7f3bb",
       "mode": 420
     },
     {
       "path": "publish_switcher/version.py",
       "size": 140,
-      "sha256": "3226e69f122dc3eb097627387eee9f3476f6ad3ca97eb4467f8f2e0025be4658",
+      "sha256": "2e18ddebe219ea8cba1ab67dac7d946e7b4b22b88c9b79a82e5f3014d551bf69",
       "mode": 420
     },
     {
@@ -1281,8 +1281,8 @@
     },
     {
       "path": "repository-template/README.md",
-      "size": 1362,
-      "sha256": "1c002c170bbcb7230e8c0389646a203021d915af849429c4e2ac48bca4ae197f",
+      "size": 1375,
+      "sha256": "302e1f57b66a94b90975de5215b6918189a1eb7696cab74215fddcc1c84a1e7f",
       "mode": 420
     },
     {
@@ -1336,10 +1336,10 @@
     {
       "path": "version.py",
       "size": 140,
-      "sha256": "3226e69f122dc3eb097627387eee9f3476f6ad3ca97eb4467f8f2e0025be4658",
+      "sha256": "2e18ddebe219ea8cba1ab67dac7d946e7b4b22b88c9b79a82e5f3014d551bf69",
       "mode": 420
     }
   ],
   "files_url": "https://gitee.com/potper/odoiotassets/raw/main/publish-switcher/release/objects/",
-  "notes": "修复 Ubuntu 启动时更新小窗不可见，窗口显示后再开始检查更新。"
+  "notes": "启动和一键更新默认同步常用图片，补齐缺失图片并替换内容变化的同名图片，保留本地独有图片。"
 }

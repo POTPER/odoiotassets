@@ -16,7 +16,7 @@ from publish_switcher.sync.manifests import asset_file, managed, validate_catalo
 from publish_switcher.common.files import atomic_json, read_json, relative_path
 from publish_switcher.sync.hashes import digest
 from publish_switcher.sync.scan import scan
-from publish_switcher.sync.formats import normalize_extensions, file_extension
+from publish_switcher.sync.formats import DEFAULT_EXTENSIONS, normalize_extensions, file_extension
 
 
 def generate(source, output, profile_id, name, version, allow_empty=(), executable=(), external=None, extensions=None):
@@ -88,8 +88,8 @@ def generate(source, output, profile_id, name, version, allow_empty=(), executab
 
 
 def main():
-    parser = argparse.ArgumentParser(description="发布所选格式（默认 .py/.json/.ttf）及 Assets；其他文件只记录元数据。")
-    parser.add_argument("--extensions", help="需发布的扩展名，逗号分隔，例如 .py,.json,.ttf,.otf；无扩展名用 <none>")
+    parser = argparse.ArgumentParser(description="发布所选格式（默认 {}）及 Assets，其他文件只记录元数据。".format(",".join(DEFAULT_EXTENSIONS)))
+    parser.add_argument("--extensions", help="替换默认发布格式，逗号分隔，例如 .py,.json,.png；无扩展名用 <none>")
     parser.add_argument("source", help="完整 publish 路径")
     parser.add_argument("output", help="独立的资源仓库目录")
     parser.add_argument("--id", required=True)

@@ -5,6 +5,7 @@ import tkinter as tk
 from tkinter import ttk
 
 from publish_switcher.updates import startup, unified
+from publish_switcher.sync.formats import DEFAULT_EXTENSIONS
 from publish_switcher.version import VERSION
 from publish_switcher.gui.widgets.icons import WM_CLASS
 
@@ -81,7 +82,7 @@ class StartupWindow:
         target, settings_path = app.target.get().strip(), app.settings_file
         if resume:
             app.run(lambda: startup.resume_startup_update(app.install_directory, VERSION, target, settings_path),
-                    self.finish, cancellable=False, system_update=True)
+                    self.finish_resume, cancellable=False, system_update=True)
             return
         try:
             values = dict(install=app.install_directory, current=VERSION, target=target,
@@ -102,6 +103,17 @@ class StartupWindow:
 
         app.run(lambda: startup.run_startup_update(event=event, **values), self.finish,
                 cancellable=False, system_update=True)
+
+    def finish_resume(self, result):
+        # 旧版先同步 publish 再安装程序，重启时尚未按新版默认格式检查图片。
+        if (result.get("success") and result.get("target") and "publish_extensions" not in result
+                and self.app.file_extensions == DEFAULT_EXTENSIONS):
+            self.running = False
+            self.progress.stop()
+            self.app.target.set(result["target"])
+            self.start()
+            return
+        self.finish(result)
 
     def update(self, value):
         app = self.app

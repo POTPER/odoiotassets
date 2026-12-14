@@ -77,7 +77,7 @@ class FilesPage:
         choices.grid(row=0, column=0, sticky="w")
         self.mode_buttons = []
         for value, text in (("incremental", "增量：只补缺失，保留已有和多余文件"),
-                            ("strict", "严格：替换差异，删除所选格式的多余文件")):
+                            ("strict", "严格：替换差异，清理多余文件（保留本地独有图片）")):
             button = ttk.Radiobutton(choices, text=text, variable=self.application.update_mode, value=value, command=self.mode_changed)
             button.pack(side="left", padx=(0, 12))
             self.mode_buttons.append(button)
@@ -150,7 +150,7 @@ class FilesPage:
         dialog.transient(self.application.root)
         dialog.grab_set()
         ttk.Label(dialog, text="按远端方案的普通文件识别格式；只读取清单，不下载资源正文。", wraplength=570).pack(anchor="w", padx=16, pady=(14, 6))
-        ttk.Label(dialog, text="严格更新会替换／删除勾选格式的文件；未勾选格式保留。\n新发现的格式默认不勾选。字体按资源文件部署，不安装到系统字体目录。",
+        ttk.Label(dialog, text="严格更新会新增和替换仓库图片，保留本地独有图片。其他勾选格式会清理本地多余文件。\n未勾选格式保留。字体按资源文件部署，不安装到系统字体目录。",
                   style="Muted.TLabel", wraplength=570).pack(anchor="w", padx=16, pady=(0, 8))
         actions = ttk.Frame(dialog, padding=(16, 8))
         actions.pack(side="bottom", fill="x")
@@ -269,7 +269,7 @@ class FilesPage:
         self.application.append(f"\n方案：{m.get('name', m['id'])} / {m['version']}")
         if preview.get("blocker"):
             self.application.append("不能应用：" + preview["blocker"])
-        self.application.append("更新方式：" + ("增量（只补齐缺失）" if preview.get("mode") == "incremental" else "严格（替换差异并删除本地多余文件）"))
+        self.application.append("更新方式：" + ("增量（只补齐缺失）" if preview.get("mode") == "incremental" else "严格（替换差异并清理多余文件，保留本地独有图片）"))
         self.application.append("权限策略：" + ("严格更新同步仓库权限；增量跳过已有文件。" if preview["sync_permissions"] else "保留本地已有文件权限；新文件用仓库权限。"))
         self.application.append("同步格式：" + describe_formats(preview["extensions"]))
         self.application.append(f"变更 {len(preview['changes'])} 项；需下载 {preview['download_bytes'] / 1024**2:.2f} MiB")
@@ -296,7 +296,7 @@ class FilesPage:
         if not preview["changes"]:
             messagebox.showinfo("无需更新", "当前更新方式没有需要修改的文件。已有文件将保持原样。")
             return
-        detail = "只新增缺失文件；已有文件跳过，本地多余文件保留。" if mode == "incremental" else "替换差异并删除所选格式的多余文件；勾选 JSON 时包括当前生效配置。"
+        detail = "只新增缺失文件；已有文件跳过，本地多余文件保留。" if mode == "incremental" else "替换差异并删除所选格式的多余文件，保留本地独有图片。勾选 JSON 时包括当前生效配置。"
         detail += "\n同步格式：" + describe_formats(preview["extensions"])
         detail += "\n权限：" + ("严格更新按仓库同步，增量跳过已有文件。" if checked["sync_permissions"] else "保留本地已有文件权限，新文件使用仓库权限。")
         if not messagebox.askyesno("确认更新", f"目标：{self.application.engine.target}\n方案：{m.get('name', m['id'])}\n变更：{len(preview['changes'])} 项\n\n{detail}\n请先退出相关任务，是否执行？"):

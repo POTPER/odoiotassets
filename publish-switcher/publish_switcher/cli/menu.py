@@ -124,7 +124,7 @@ class TerminalMenu:
             return
         checked = self.checked
         print("1. 增量：只新增缺失文件，已有文件跳过，本地多余文件保留。")
-        print("2. 严格：替换、删除所选格式内的差异和多余文件。")
+        print("2. 严格：替换差异并清理多余文件，保留本地独有图片。")
         choice = self.choose("选择更新方式（0 返回）：", 2)
         if choice is None:
             return
@@ -137,7 +137,7 @@ class TerminalMenu:
             print("无需更新，未修改 publish。")
             return
         permissions = "严格同步仓库权限；增量仍跳过已有文件" if checked["sync_permissions"] else "保留本地已有文件权限；新文件用仓库权限"
-        detail = "增量只补齐缺失文件。" if mode == "incremental" else "严格更新会覆盖差异并删除所选格式的多余文件；勾选 JSON 时包括生效配置。"
+        detail = "增量只补齐缺失文件。" if mode == "incremental" else "严格更新会覆盖差异并清理多余文件，保留本地独有图片。勾选 JSON 时包括生效配置。"
         detail += "\n同步格式：" + describe(self.extensions)
         if not self.confirmed("目标：{}\n{}\n权限：{}\n请先退出主程序和相关 Python 任务。".format(checked["target"], detail, permissions)):
             return

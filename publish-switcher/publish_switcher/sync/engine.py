@@ -13,7 +13,7 @@ import sys
 import time
 import uuid
 from publish_switcher.common.compat import is_relative_to, remove_suffix
-from publish_switcher.sync.formats import LEGACY_EXTENSIONS, describe, file_extension, normalize_extensions
+from publish_switcher.sync.formats import IMAGE_EXTENSIONS, LEGACY_EXTENSIONS, describe, file_extension, normalize_extensions
 from pathlib import Path
 from publish_switcher.common.errors import SyncError, check_cancel
 from publish_switcher.common.files import fsync_dir, operation_lock, read_json, relative_path
@@ -72,8 +72,26 @@ class Engine:
     def manages(self, path):
         return file_extension(path) in self.extensions
 
-    def scope_scan(self, root, cancel=None):
-        return scan(root, cancel, scoped=True, hash_filter=self.manages)
+    def file_scope(self, manifest, restoring=False):
+        """图片只管理仓库发布的路径，避免清理设备拍摄的照片。旧备份沿用原范围。"""
+        if self.scope == "assets" or IMAGE_EXTENSIONS.isdisjoint(self.extensions):
+            return self.manages
+        if restoring:
+            if "image_paths" not in manifest:
+                return self.manages
+            paths = set(manifest["image_paths"])
+        else:
+            paths = {e["path"] for e in manifest["entries"]
+                     if e["type"] == "file" and file_extension(e["path"]) in IMAGE_EXTENSIONS}
+
+        def included(path):
+            ext = file_extension(path)
+            return ext in self.extensions and (ext not in IMAGE_EXTENSIONS or path in paths)
+
+        return included
+
+    def scope_scan(self, root, cancel=None, hash_filter=None):
+        return scan(root, cancel, scoped=True, hash_filter=hash_filter or self.manages)
 
     def blockers(self, manifest, paths):
         return sync_blockers(manifest, paths, self.manages)
@@ -209,7 +227,8 @@ class Engine:
                 raise SyncError(preview["blocker"])
             if on_download is not None and preview["changes"]:
                 self.preflight()
-            all_desired = {e["path"]: e for e in manifest["entries"] if e["type"] == "file" and self.manages(e["path"])}
+            manages = self.file_scope(manifest, _restore)
+            all_desired = {e["path"]: e for e in manifest["entries"] if e["type"] == "file" and manages(e["path"])}
             if not preview["changes"]:
                 log("没有需要更新的文件，未修改 publish。")
                 return {"id": manifest["id"], "version": manifest["version"], "backup": None, "unchanged": True, "mode": mode}
@@ -226,7 +245,7 @@ class Engine:
                         break
                     if parent.is_symlink() or (parent.exists() and not parent.is_dir()):
                         raise SyncError("同步父目录与本机文件或符号链接冲突：" + str(parent))
-            retained = {p: e for p, e in preview["actual"].items() if mode == "incremental" and e["type"] == "file" and self.manages(p)}
+            retained = {p: e for p, e in preview["actual"].items() if mode == "incremental" and e["type"] == "file" and manages(p)}
             file_bytes = sum(e["size"] for e in desired.values()) + (0 if self.retain_links else sum(e["size"] for e in retained.values()))
             needed = file_bytes + preview["download_bytes"] + 16 * 1024 * 1024
             if shutil.disk_usage(self.state).free < needed:
@@ -244,7 +263,7 @@ class Engine:
                         dest.mkdir()
                     elif old["type"] == "symlink":
                         os.symlink(old["target"], dest)
-                    elif not self.manages(path):
+                    elif not manages(path):
                         os.link(self.target / path, dest)
                     elif mode == "incremental":
                         if self.retain_links:
@@ -304,8 +323,8 @@ class Engine:
                         fsync_dir(stage / path)
                         os.chmod(stage / path, int(old["mode"], 8))
                 fsync_dir(stage)
-                actual = self.scope_scan(stage, cancel)
-                actual_managed = {p for p, e in actual.items() if e["type"] == "file" and self.manages(p)}
+                actual = self.scope_scan(stage, cancel, manages)
+                actual_managed = {p for p, e in actual.items() if e["type"] == "file" and manages(p)}
                 expected_files = dict(retained)
                 expected_files.update(desired)
                 if actual_managed != expected_files.keys() or any(not equivalent(actual[p], e) for p, e in expected_files.items()):
@@ -313,13 +332,15 @@ class Engine:
                 root_mode = stat.S_IMODE(self.target.stat().st_mode) if self.target.exists() else 0o755
                 os.chmod(stage, root_mode)
                 check_cancel(cancel)
-                latest = self.scope_scan(self.target, cancel) if self.target.exists() else {}
+                latest = self.scope_scan(self.target, cancel, manages) if self.target.exists() else {}
                 if latest != preview["actual"]:
                     raise SyncError("准备更新期间本地文件发生变化，请重新检查并确认。")
                 log(self.scope_label + " 已校验，其他资源已保留，开始切换（此阶段不能取消）。")
                 info = {"id": manifest["id"], "version": manifest["version"],
                         "name": manifest.get("name", manifest["id"]), "applied_at": time.time(), "scope": self.scope, "mode": mode,
                         "sync_permissions": bool(sync_permissions), "extensions": list(self.extensions)}
+                if self.scope != "assets" and not IMAGE_EXTENSIONS.isdisjoint(self.extensions):
+                    info["image_paths"] = [p for _, p in preview["changes"] if file_extension(p) in IMAGE_EXTENSIONS]
                 if on_commit:
                     on_commit()
                 return self._commit(stage, info)
@@ -342,11 +363,14 @@ class Engine:
             backup = self.state / "backups" / token
             if backup.parent != self.state / "backups" or not backup.is_dir() or backup.is_symlink():
                 raise SyncError("备份目录不存在或无效。")
-            snapshot = restoring.scope_scan(backup)
+            manages = restoring.file_scope(current, restoring=True)
+            snapshot = restoring.scope_scan(backup, hash_filter=manages)
             entries = [dict(e, path=p, source=p) if e["type"] == "file" else dict(e, path=p)
-                       for p, e in snapshot.items() if e["type"] == "directory" or (e["type"] == "file" and restoring.manages(p))]
+                       for p, e in snapshot.items() if e["type"] == "directory" or (e["type"] == "file" and manages(p))]
             manifest = {"schema_version": 1, "id": "restored", "version": "backup", "name": "恢复的 " + describe(extensions),
                         "entries": entries, "allowed_empty": [e["path"] for e in entries if e["type"] == "file" and e["size"] == 0]}
+            if "image_paths" in current:
+                manifest["image_paths"] = current["image_paths"]
         # Restore the saved permissions as well as bytes, independent of update preferences.
         return restoring.apply(manifest, Source(local=backup), log=log, sync_permissions=True, _restore=True)
 

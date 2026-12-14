@@ -149,6 +149,7 @@ def run_update(install, current, target, repositories, presets, extensions, rele
             tool_update.recover_update(install)
             if destination is not None:
                 engine = Engine(destination, extensions=extensions)
+                result["publish_extensions"] = list(engine.extensions)
                 engine.startup_recover()
                 if allow_missing_target and not destination.is_dir():
                     raise SyncError("恢复后 publish 目录不可用，请在工程师设置中检查。")
