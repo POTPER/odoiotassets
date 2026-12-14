@@ -168,7 +168,7 @@
     "TrainIntroduction": "面向寒地木构历史建筑，以点云逆向建模、无损检测、专用传感和数字孪生为主线，把检测、监测、预警和巡检复核归集到构件级台账，实现提前预警与闭环运维。",
     "EquipmentPerformance": "倾角传感器、应变传感器、屋面压力传感器、温湿度传感器、蜂鸣器模块、语音报警模块",
     "CommunicationMode": "寒地木构历史建筑构件级检测、监测、预警与保护性修复决策。",
-    "ImagePath": "Assets/ZHTrain/wdgc.png",
+    "ImagePath": "Assets/ZHTrain/wzj.png",
     "DeviceImagePath": ""
   },
   {
